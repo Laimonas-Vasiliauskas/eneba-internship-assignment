@@ -16,6 +16,7 @@ func TestLoadPort(t *testing.T) {
 	}{
 		{name: "unset defaults", unset: true, want: 8080},
 		{name: "empty defaults", value: "", want: 8080},
+		{name: "platform provided port", value: "10000", want: 10000},
 		{name: "minimum port", value: "1", want: 1},
 		{name: "maximum port", value: "65535", want: 65535},
 		{name: "nonnumeric", value: "abc", wantErr: true},
@@ -87,12 +88,27 @@ func TestLoadDatabaseConfig(t *testing.T) {
 			},
 			want: Config{Port: 8080, DatabaseHost: "db", DatabasePort: 5544, DatabaseSSLMode: "verify-full", DatabaseName: "service", DatabaseUser: "service-user", DatabasePassword: "service-password", JWTSecret: "abcdefghijklmnopqrstuvwxyz123456", CORSAllowedOrigin: "https://shop.example.com"},
 		},
+		{
+			name: "DATABASE_URL overrides local database settings",
+			env: map[string]string{
+				"DATABASE_URL":        "postgresql://render-user:example-password@dpg-example.internal:5432/marketplace?sslmode=require",
+				"POSTGRES_DB":         "",
+				"POSTGRES_USER":       "",
+				"POSTGRES_PASSWORD":   "",
+				"POSTGRES_PORT":       "not-used",
+				"POSTGRES_SSLMODE":    "not-used",
+				"CORS_ALLOWED_ORIGIN": "https://shop.example.com",
+			},
+			want: Config{Port: 8080, DatabaseConnectionString: "postgresql://render-user:example-password@dpg-example.internal:5432/marketplace?sslmode=require", JWTSecret: "01234567890123456789012345678901", CORSAllowedOrigin: "https://shop.example.com"},
+		},
 		{name: "missing database name", env: map[string]string{"POSTGRES_DB": ""}, wantErr: true},
 		{name: "missing user", env: map[string]string{"POSTGRES_USER": ""}, wantErr: true},
 		{name: "missing password", env: map[string]string{"POSTGRES_PASSWORD": ""}, wantErr: true},
 		{name: "invalid database port", env: map[string]string{"POSTGRES_PORT": "not-a-port"}, wantErr: true},
 		{name: "database port out of range", env: map[string]string{"POSTGRES_PORT": "65536"}, wantErr: true},
 		{name: "invalid database SSL mode", env: map[string]string{"POSTGRES_SSLMODE": "verify"}, wantErr: true},
+		{name: "invalid CORS wildcard", env: map[string]string{"CORS_ALLOWED_ORIGIN": "*"}, wantErr: true},
+		{name: "CORS origin must not include a path", env: map[string]string{"CORS_ALLOWED_ORIGIN": "https://shop.example.com/path"}, wantErr: true},
 	}
 
 	for _, test := range tests {
@@ -143,6 +159,15 @@ func TestDatabaseURLUsesConfiguredSSLMode(t *testing.T) {
 	}
 }
 
+func TestDatabaseURLUsesConfiguredConnectionString(t *testing.T) {
+	connectionString := "postgresql://render-user:example-password@dpg-example.internal:5432/marketplace?sslmode=require"
+	config := Config{DatabaseConnectionString: connectionString}
+
+	if got := config.DatabaseURL(); got != connectionString {
+		t.Fatalf("expected configured connection string to be preserved, got %q", got)
+	}
+}
+
 func TestLoadCORSAllowedOriginDefaultsWhenEmpty(t *testing.T) {
 	setDefaultDatabaseEnv(t)
 	t.Setenv("PORT", "")
@@ -172,6 +197,7 @@ func TestLoadRequiresJWTSecretOfAtLeast32Bytes(t *testing.T) {
 
 func setDefaultDatabaseEnv(t *testing.T) {
 	t.Helper()
+	t.Setenv("DATABASE_URL", "")
 	t.Setenv("CORS_ALLOWED_ORIGIN", "")
 	t.Setenv("POSTGRES_HOST", "")
 	t.Setenv("POSTGRES_PORT", "")

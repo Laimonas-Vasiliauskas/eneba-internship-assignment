@@ -94,8 +94,9 @@ BEGIN
 END;
 $$;
 
-INSERT INTO products (slug, name, description, category, platform, region)
-SELECT slug, name, description, category, platform, region
+INSERT INTO products (slug, name, description, category, platform, region, image_url)
+SELECT slug, name, description, category, platform, region,
+       '/images/products/' || slug || '.jpg'
 FROM seed_marketplace_products
 ON CONFLICT (slug) DO NOTHING;
 

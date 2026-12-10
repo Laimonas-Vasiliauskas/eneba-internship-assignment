@@ -9,7 +9,7 @@ import (
 
 const (
 	corsAllowedMethods = "GET, POST, OPTIONS"
-	corsAllowedHeaders = "Content-Type, Authorization"
+	corsAllowedHeaders = "Content-Type, Authorization, Idempotency-Key"
 )
 
 func corsMiddleware(allowedOrigin string) func(http.Handler) http.Handler {
@@ -63,7 +63,7 @@ func areAllowedCORSHeaders(headers string) bool {
 		if header == "" {
 			continue
 		}
-		if !strings.EqualFold(header, "Content-Type") && !strings.EqualFold(header, "Authorization") {
+		if !strings.EqualFold(header, "Content-Type") && !strings.EqualFold(header, "Authorization") && !strings.EqualFold(header, "Idempotency-Key") {
 			return false
 		}
 	}

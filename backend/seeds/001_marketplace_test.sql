@@ -33,6 +33,15 @@ BEGIN
 
     IF EXISTS (
         SELECT 1
+        FROM products
+        WHERE slug LIKE 'seed-marketplace-%'
+          AND image_url IS DISTINCT FROM '/images/products/' || slug || '.jpg'
+    ) THEN
+        RAISE EXCEPTION 'Every seeded product must use its local slug-based image path';
+    END IF;
+
+    IF EXISTS (
+        SELECT 1
         FROM products product
         WHERE product.slug LIKE 'seed-marketplace-%'
           AND (

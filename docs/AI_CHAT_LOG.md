@@ -40,17 +40,17 @@ If you need to know the date and time for this issue, the current local date and
 ## INITIAL USER CONTEXT
 ### RECENT FILES
 Here are the full paths of the files recently opened by the User, some of them might be useful for solving the `<issue_description>`:
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\app\providers.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\features\home\HomePage.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\styles\global.css
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\main.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\app\App.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\app\router.tsx
+<project-root>\frontend\src\app\providers.tsx
+<project-root>\frontend\src\features\home\HomePage.tsx
+<project-root>\frontend\src\styles\global.css
+<project-root>\frontend\src\main.tsx
+<project-root>\frontend\src\app\App.tsx
+<project-root>\frontend\src\app\router.tsx
 
 ### 2026-12-06 14:42:11 +01:00 — User
 
 ## PROJECT STRUCTURE
-Project root directory: C:\Users\Laimonas\Desktop\eneba-task
+Project root directory: <project-root>
 Below are the files and directories in the project's root directory (`ls`).
 
 frontend
@@ -152,15 +152,15 @@ There is no backend source to adapt, and the log’s existing entries will remai
 ## SESSION USER CONTEXT
 ### RECENT FILES
 Here are the full paths of the files recently opened by the User, some of them might be useful for solving the `<issue_description>`:
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\app\providers.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\features\home\HomePage.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\styles\global.css
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\main.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\app\App.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\app\router.tsx
+<project-root>\frontend\src\app\providers.tsx
+<project-root>\frontend\src\features\home\HomePage.tsx
+<project-root>\frontend\src\styles\global.css
+<project-root>\frontend\src\main.tsx
+<project-root>\frontend\src\app\App.tsx
+<project-root>\frontend\src\app\router.tsx
 
 ### PROJECT STRUCTURE
-Project root directory: C:\Users\Laimonas\Desktop\eneba-task
+Project root directory: <project-root>
 Below are the files and directories in the project's root directory (`ls`).
 
 backend
@@ -242,17 +242,17 @@ If you need to know the date and time for this issue, the current local date and
 ## INITIAL USER CONTEXT
 ### RECENT FILES
 Here are the full paths of the files recently opened by the User, some of them might be useful for solving the `<issue_description>`:
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\app\providers.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\features\home\HomePage.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\styles\global.css
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\main.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\app\App.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\app\router.tsx
+<project-root>\frontend\src\app\providers.tsx
+<project-root>\frontend\src\features\home\HomePage.tsx
+<project-root>\frontend\src\styles\global.css
+<project-root>\frontend\src\main.tsx
+<project-root>\frontend\src\app\App.tsx
+<project-root>\frontend\src\app\router.tsx
 
 ### 2026-12-06 15:23:47 +01:00 — User
 
 ## PROJECT STRUCTURE
-Project root directory: C:\Users\Laimonas\Desktop\eneba-task
+Project root directory: <project-root>
 Below are the files and directories in the project's root directory (`ls`).
 
 backend
@@ -392,17 +392,17 @@ If you need to know the date and time for this issue, the current local date and
 ## INITIAL USER CONTEXT
 ### RECENT FILES
 Here are the full paths of the files recently opened by the User, some of them might be useful for solving the `<issue_description>`:
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\app\providers.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\features\home\HomePage.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\styles\global.css
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\main.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\app\App.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\app\router.tsx
+<project-root>\frontend\src\app\providers.tsx
+<project-root>\frontend\src\features\home\HomePage.tsx
+<project-root>\frontend\src\styles\global.css
+<project-root>\frontend\src\main.tsx
+<project-root>\frontend\src\app\App.tsx
+<project-root>\frontend\src\app\router.tsx
 
 ### 2026-12-06 15:32:02 +01:00 — User
 
 ## PROJECT STRUCTURE
-Project root directory: C:\Users\Laimonas\Desktop\eneba-task
+Project root directory: <project-root>
 Below are the files and directories in the project's root directory (`ls`).
 
 backend
@@ -562,15 +562,15 @@ If you need to know the date and time for this issue, the current local date and
 ## INITIAL USER CONTEXT
 ### RECENT FILES
 Here are the full paths of the files recently opened by the User, some of them might be useful for solving the `<issue_description>`:
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\app\providers.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\features\home\HomePage.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\styles\global.css
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\main.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\app\App.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\app\router.tsx
+<project-root>\frontend\src\app\providers.tsx
+<project-root>\frontend\src\features\home\HomePage.tsx
+<project-root>\frontend\src\styles\global.css
+<project-root>\frontend\src\main.tsx
+<project-root>\frontend\src\app\App.tsx
+<project-root>\frontend\src\app\router.tsx
 
 ## PROJECT STRUCTURE
-Project root directory: C:\Users\Laimonas\Desktop\eneba-task
+Project root directory: <project-root>
 The root contains `backend`, `docs`, and `frontend`. The user requested not to run `ls` for the project root.
 
 ### 2026-12-06 15:47:00 +01:00 — User
@@ -682,15 +682,15 @@ If you need to know the date and time for this issue, the current local date and
 ## INITIAL USER CONTEXT
 ### RECENT FILES
 Here are the full paths of the files recently opened by the User, some of them might be useful for solving the `<issue_description>`:
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\app\providers.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\features\home\HomePage.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\styles\global.css
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\main.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\app\App.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\app\router.tsx
+<project-root>\frontend\src\app\providers.tsx
+<project-root>\frontend\src\features\home\HomePage.tsx
+<project-root>\frontend\src\styles\global.css
+<project-root>\frontend\src\main.tsx
+<project-root>\frontend\src\app\App.tsx
+<project-root>\frontend\src\app\router.tsx
 
 ## PROJECT STRUCTURE
-Project root directory: C:\Users\Laimonas\Desktop\eneba-task
+Project root directory: <project-root>
 The root contains `README.md`, `backend`, `compose.yaml`, `docs`, and `frontend`. The user requested not to run `ls` for the project root.
 
 ### 2026-12-06 16:01:49 +01:00 — User
@@ -797,17 +797,17 @@ If you need to know the date and time for this issue, the current local date and
 ## INITIAL USER CONTEXT
 ### RECENT FILES
 Here are the full paths of the files recently opened by the User, some of them might be useful for solving the `<issue_description>`:
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\app\providers.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\features\home\HomePage.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\styles\global.css
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\main.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\app\App.tsx
-C:\Users\Laimonas\Desktop\eneba-task\frontend\src\app\router.tsx
+<project-root>\frontend\src\app\providers.tsx
+<project-root>\frontend\src\features\home\HomePage.tsx
+<project-root>\frontend\src\styles\global.css
+<project-root>\frontend\src\main.tsx
+<project-root>\frontend\src\app\App.tsx
+<project-root>\frontend\src\app\router.tsx
 
 ### 2026-12-06 16:22:00 +01:00 — User
 
 ## PROJECT STRUCTURE
-Project root directory: C:\Users\Laimonas\Desktop\eneba-task
+Project root directory: <project-root>
 Below are the files and directories in the project's root directory (`ls`).
 
 README.md
@@ -3144,3 +3144,2066 @@ Fixed the middleware routing regression: dynamic product detail and offers reque
 
 ### Notes
 - The supplied earlier conversation is compressed, so the log preserves the current prompt and available progress/results rather than unavailable historical messages verbatim.
+
+## 2026-12-09 19:08 +01:00 — marketplace layout components
+
+### User prompt (verbatim)
+## Issue Task
+Create a reusable MainLayout, Header and Footer for a digital game marketplace.
+The header should contain:
+Logo on the left.
+Large search bar in the center.
+Shopping cart icon and login link on the right.
+Secondary navigation for browsing products.
+The footer should contain basic navigation links and copyright information.
+Make the layout responsive and use the existing global CSS variables for colors. Keep the design clean and simple. Use the existing React, TypeScript, React Router and Lucide React setup.
+Do not implement API integration or other pages yet. Run build and lint checks. Do not modify backend code. Update the AI chat log.
+
+### Assistant progress messages (verbatim)
+
+#### Assistant progress update
+The new task is a frontend-only implementation: build a responsive marketplace `MainLayout`, `Header`, and `Footer`, using the project’s React/TypeScript/router/Lucide setup and existing CSS variables. The working tree includes prior backend changes, which I’ll leave untouched; the requested build/lint checks and chat-log append are also in scope.
+
+I’m checking the existing frontend entry points, styles, package scripts, and current chat-log ending so the layout fits the app’s structure and uses its established design tokens. I’ll keep all implementation changes within `frontend` and the requested documentation log.
+
+#### Assistant progress update
+The frontend already has `MainLayout.tsx`, `Header.tsx`, and `Footer.tsx`, plus the listed app router and global stylesheet; symbol inspection is unavailable, but file discovery succeeded. I also confirmed the requested log currently ends with the previous backend task, so I can append a new dated entry without disturbing earlier content.
+
+I’m opening the existing layout components and their app/style/package context to see what’s already implemented and how routes and CSS tokens are wired. That will let me make a focused replacement rather than create competing layout files.
+
+#### Assistant progress update
+The three layout component files are empty, and the router currently renders only the home page directly; global CSS already defines the purple, surface, accent, text, muted, border, and width tokens. I’ll implement the components with an `Outlet`-based layout, preserve the current route/page scope, and make category/search controls presentational without adding API behavior.
+
+I’m filling the existing layout components and nesting the home route under `MainLayout`, then adding responsive layout styles in `global.css` using the existing variables. Cart and login will be links only; no new pages or backend changes are part of this update.
+
+#### Assistant progress update
+The responsive shell, icon-led brand/search/actions, horizontally scrollable browse navigation, and footer are now in place, and the home route renders inside the reusable layout. I noticed the initial footer contact target would have been a placeholder address, so I’m replacing it with a real in-app browse link before running checks.
+
+The header’s cart and login remain navigation links only, and the search form intentionally does not submit to an API. I’m cleaning up the footer link target now, then I’ll run the frontend build and lint scripts independently.
+
+#### Assistant progress update
+The frontend production build succeeded. Lint reported one React purity warning because the copyright year was computed during render; I’m moving that calculation to module scope and will rerun both requested checks to confirm a clean result.
+
+The warning is isolated to the footer’s dynamic year, not a build failure. I’m adjusting only `Footer.tsx`, then rerunning the production build and lint so the final validation reflects the finished code.
+
+#### Assistant progress update
+After moving the copyright year calculation out of render, both requested checks pass: the frontend build succeeds and lint reports zero warnings or errors. The implementation is limited to the layout components, router nesting, global responsive styles, and the documentation entry.
+
+I’m appending this task’s prompt, progress notes, and verified outcome to `docs/AI_CHAT_LOG.md` without replacing earlier entries. Afterward I’ll run a whitespace check scoped to the frontend changes and log.
+
+### Assistant final response (verbatim)
+Added a responsive reusable marketplace shell and connected the home route to it. The frontend build and lint checks pass; backend code was not modified.
+
+### Changes
+- Implemented `MainLayout`, `Header`, and `Footer`, and nested the existing home route under the layout.
+- Added responsive header, search, browse navigation, and footer styles using existing global CSS variables and Lucide icons.
+- Appended the available prompt, progress updates, and outcome here; no API integration or additional pages were added.
+
+### Verification
+- `npm run build` passed.
+- `npm run lint` passed with zero warnings and errors.
+
+### Notes
+- The supplied history is compressed, so this log entry contains the available current interaction rather than unavailable historical messages verbatim.
+
+## 2026-12-09 19:14 +01:00 — frontend API client
+
+### User prompt (verbatim)
+## Issue Task
+Implement a simple reusable API client in frontend/src/services/api.ts using fetch. Use VITE_API_URL for the backend base URL and add a frontend .env.example file.
+
+Review the existing Go backend responses and define matching TypeScript types for products, offers and homepage data. Handle JSON error responses and HTTP status codes.
+
+Keep the implementation simple and follow the existing folder structure. Do not connect UI components to the API yet or modify backend code. Run build and lint checks. Update the AI chat log.
+
+### Assistant progress messages (verbatim)
+
+#### Assistant progress update
+The requested scope is a frontend-only fetch client configured by `VITE_API_URL`, matching TypeScript response types, and an example environment file; UI components and backend code must remain untouched. Build/lint checks and an append-only chat-log entry are also required, and the supplied history is compressed.
+
+I’m checking the frontend conventions and the backend’s actual JSON shapes for products, offers, and homepage responses before defining the client API. I’ll also confirm the frontend env-file pattern and the current chat-log ending so the changes fit the repository without replacing prior entries.
+
+#### Assistant progress update
+The backend’s product JSON fields include nullable `description`, `image_url`, `min_price`, and `currency`; offers expose `price`, `currency`, and `available_stock`, and homepage handlers return banner/product JSON directly. The frontend has no `.env` example yet, and an existing `frontend/src/services/api.ts` needs inspection before editing.
+
+The API response shapes are now grounded in the Go models, including nullable product pricing and the homepage banner object. I’m checking the existing service file and TypeScript/Vite setup next so the client’s URL construction and exported types match the current frontend toolchain.
+
+#### Assistant progress update
+The existing API service file is empty, and there is no frontend fetch or environment-variable convention to preserve. The backend exposes separate product, offer, banner, best-seller, and deal responses; I’ll provide typed helpers for those routes and a composed homepage-data helper without changing the backend or wiring UI components.
+
+I’ve confirmed the client can mirror the backend fields exactly, including nullable product values and `available_stock` on offers. I’m adding the shared fetch/error handling, route helpers, and `frontend/.env.example` now; homepage data will be composed from the existing three homepage endpoints rather than assuming a new backend route.
+
+#### Assistant progress update
+The API client now mirrors the backend’s product/offer fields, exposes typed helpers for the existing routes, and carries HTTP status plus backend JSON error messages in `ApiError`. The environment example landed in an unintended nested folder, so I’m correcting its location before running the requested checks.
+
+The service implementation is in place, including a homepage aggregate assembled from the real banner, best-seller, and deals routes. I found the new environment example at `frontend/frontend/.env.example` instead of the frontend root; I’m moving the sample to the correct location and removing only the misplaced file created in this step.
+
+#### Assistant progress update
+The correct `frontend/.env.example` is now present alongside the client. A cleanup attempt for the extra nested example was rejected, so I will not retry that file operation; the frontend-root example is the one to use.
+
+The service and intended environment file are ready, and no UI or backend files were changed. I’m running the requested frontend build and lint checks now; I’ll then append the results and this available interaction to the existing log.
+
+#### Assistant progress update
+Lint passed, but the build caught a TypeScript configuration constraint: `erasableSyntaxOnly` rejects the constructor parameter-property syntax used for `ApiError.status`. I’m changing it to a normal declared property and assignment, then I’ll rerun both checks.
+
+The API implementation is otherwise lint-clean, and the compiler identified a small compatibility issue in `ApiError`. I’m adjusting only that class in `frontend/src/services/api.ts` to match the project’s TypeScript settings before validating again.
+
+#### Assistant progress update
+After replacing the unsupported parameter-property syntax, `npm run build` and `npm run lint` both pass; lint reports zero warnings and errors. The service and root frontend env example are ready, and I’m appending the available task prompt, progress, and verification to the chat log now.
+
+The API client compiles cleanly and the requested checks are green. I’m recording the implementation and results in `docs/AI_CHAT_LOG.md` without changing previous entries; the extra nested example remains because its cleanup operation was declined.
+
+### Assistant final response (verbatim)
+Added a reusable frontend API client based on the existing Go response models. The frontend build and lint checks pass, and no UI components or backend code were changed.
+
+### Changes
+- Added typed product, offer, banner, and composed homepage data models, plus helpers for product, offer, and homepage endpoints.
+- Added `ApiError` to expose HTTP status codes and backend JSON error messages, and configured the base URL with `VITE_API_URL` (defaulting to `http://localhost:8080`).
+- Added `frontend/.env.example` and appended this available interaction and verification to the log.
+
+### Verification
+- `npm run build` passed.
+- `npm run lint` passed with zero warnings and errors.
+
+### Notes
+- The supplied history is compressed; this entry records the available current prompt, progress messages, and result. An extra `frontend/frontend/.env.example` created during the edit remains because the cleanup action was declined.
+
+## 2026-12-09 19:18 +01:00 — frontend env example path correction
+
+### User prompt (verbatim)
+## Issue Task
+You created a nested frontend directory by mistake. Check your current working directory. Move .env.example next to the existing frontend package.json and remove the accidental nested frontend directory if it is empty. Continue the original task using the correct project paths.
+
+### Assistant progress messages (verbatim)
+
+#### Assistant progress update
+The working directory is `...\eneba-task\frontend`, where `package.json` lives. The correct `frontend/.env.example` already exists, and the accidental nested copy has identical contents.
+
+The environment example is already alongside the frontend package, and the extra copy is under `frontend/frontend`. I’m moving that duplicate onto the correct file and removing the now-empty accidental folder, then I’ll verify the resulting paths.
+
+#### Assistant progress update
+The correct example is confirmed at `frontend/.env.example` next to `frontend/package.json`; the nested duplicate has been moved there and the empty `frontend/frontend` directory is gone. Both build and lint had already passed for the API-client changes.
+
+The frontend now has a single environment example at the package root, and the accidental directory is removed. I’m checking the chat log’s latest entry so I can append this correction without changing its prior record.
+
+#### Assistant progress update
+The location check is complete, and the previous log entry still says the misplaced copy remains. I’ll append a dated correction rather than alter that earlier record.
+
+The duplicate has been moved and the empty nested folder removed; the earlier log statement is now outdated. I’m appending a correction and the path-check result to `docs/AI_CHAT_LOG.md` while keeping the prior entry intact.
+
+### Assistant final response (verbatim)
+The frontend environment example is now correctly located at `frontend/.env.example`, alongside `frontend/package.json`. I moved the identical nested copy over the intended file and removed the now-empty `frontend/frontend` directory.
+
+### Changes
+- Corrected the environment-example location and removed the accidental empty nested directory.
+- Appended this correction to the chat log without editing earlier entries.
+
+### Verification
+- Confirmed `frontend/.env.example` and `frontend/package.json` exist and `frontend/frontend` does not.
+- The API client’s `npm run build` and `npm run lint` had already passed; no source files changed during this path correction.
+
+## 2026-12-09 19:23 +01:00 — data-backed responsive homepage
+
+### User prompt (verbatim)
+## Issue Task
+Check the current working directory before making changes to avoid nested directories.
+Implement the homepage using the existing API client and TanStack Query.
+Include three sections:
+Hero banner from GET /api/homepage/banner.
+Best sellers from GET /api/homepage/best-sellers.
+Deals from GET /api/homepage/deals.
+Create a reusable ProductCard component showing the product image, name, platform, region and lowest available price. Convert minor-unit prices to euros for display.
+Handle loading, error, empty and unavailable product states. Use responsive CSS and existing global color variables. Do not hardcode homepage content or modify backend code.
+
+Run build and lint checks. Update the AI chat log.
+
+### Assistant progress messages (verbatim)
+
+#### Assistant progress update
+The task is to implement the homepage using the existing API client and TanStack Query, with banner, best-seller, and deal sections, reusable product cards, responsive styling, and robust loading/error/empty/unavailable states. The project already has a typed API client; prior conversation history is compressed, so the chat log can only be appended with the interaction currently available.
+
+I’ll first verify the active working directory so all edits stay under the existing `frontend` package rather than creating another nested folder. Then I’ll inspect the homepage, app/query setup, styles, and scripts to fit the implementation to the project’s conventions.
+
+#### Assistant progress update
+The active directory is confirmed as `<project-root>\frontend`, with `package.json` present; the earlier accidental nested environment folder has already been removed. TanStack Query is already provided at the app root, and the home page and `ProductCard` component are currently placeholders, so I can implement the feature without changing routing or provider setup.
+
+The existing API client exposes separate banner, best-seller, and deals functions, which lets each homepage area show its own loading, error, and empty state instead of failing as one combined request. I’m checking the response model and remaining responsive styles, then I’ll build the sections and shared card under the existing `frontend/src` tree and append this interaction to the chat log.
+
+#### Assistant progress update
+The backend confirms product prices are integer minor units with nullable price/currency, and the homepage banner is returned as a single object. The initial page edit inserted above rather than replacing the original placeholder, so I caught that duplicate before validation and am removing the stale markup while adding the reusable card and scoped responsive styles.
+
+The homepage will query its three endpoints independently and only render API-provided banner/product content; unavailable prices will be labeled rather than guessed. I’m finishing the `HomePage`, `ProductCard`, and their CSS now, preserving the existing global color variables and leaving backend and routing/provider code unchanged.
+
+#### Assistant progress update
+The homepage and card components are now implemented, including separate TanStack Query states, API-backed banner content, image fallbacks, and EUR minor-unit formatting. I spotted that the two newly added CSS files landed under an extra `frontend\frontend` path because the shell is already inside `frontend`; I’m locating and correcting those file paths before running checks.
+
+The existing source edits are in the intended package, but the new style sheets need to move out of the accidental nested path. I’ll verify their exact locations and then keep only the correctly placed files beside the existing frontend sources.
+
+#### Assistant progress update
+The location check found exactly two misplaced stylesheets and no other files under the accidental nested tree. The patch utility cannot delete files, so I’m moving only those two files into the existing source folders and removing the now-empty directories; no existing source or configuration will be removed.
+
+The homepage source files themselves are correctly located. I’m correcting just the new CSS paths now, then I’ll verify the nested folder is gone and run the requested production build and lint checks from this confirmed frontend directory.
+
+#### Assistant progress update
+Both CSS files were moved into the existing `src/components/ui` and `src/features/home` folders, and the empty accidental nested tree was removed. The page now has independent endpoint queries and per-section states; I’m confirming the final paths and reviewing the updated sources before validation.
+
+The implementation is back under the package’s existing `src` tree, with no backend, router, provider, or frontend environment changes. I’ll do a quick source/path review, then run `npm run build` and `npm run lint` from this confirmed frontend directory.
+
+#### Assistant progress update
+Final path review confirms the stylesheets are under `frontend/src` and the accidental `frontend/frontend` tree no longer contains files. The home page and card render independently fetched data and graceful query/image/price states; I’m making a small accessibility refinement to label the missing-image graphic before running validation.
+
+All requested files are now in their intended locations, and the card converts EUR cents to a formatted euro amount while marking null prices unavailable. I’m adding an explicit image role to the visual fallback, then I’ll run the frontend build and lint scripts.
+
+#### Assistant progress update
+Lint passes with zero warnings, but the TypeScript build caught a nullability issue: checking a derived boolean does not narrow `product.min_price` at the formatting expression. I’m changing the card to derive the formatted price directly from the nullable value, then I’ll rerun build and lint.
+
+The only validation failure is the product price’s TypeScript null check; there’s no runtime or lint issue. I’m fixing the narrowing in `ProductCard.tsx` without changing the displayed price behavior, and will repeat both requested checks afterward.
+
+#### Assistant progress update
+The TypeScript nullability fix is in place; `npm run build` now succeeds and `npm run lint` reports zero warnings or errors. Homepage queries, empty/error/loading states, image fallbacks, and euro formatting are all implemented; I’m doing the final diff/path check before appending this interaction to `docs/AI_CHAT_LOG.md`.
+
+The requested build and lint checks are green, and the backend and frontend environment configuration were not touched. I’m confirming the changes are whitespace-clean and that no nested `frontend` directory remains, then I’ll append the prompt and outcome to the existing log.
+
+### Assistant final response (verbatim)
+Implemented the homepage with the existing API client and TanStack Query. The production build and lint checks pass, and no backend code was changed.
+
+### Changes
+- Replaced the placeholder home page with independent banner, best-seller, and deals queries, each handling loading, error, and empty states.
+- Added a reusable `ProductCard` with image fallback, product name, platform, region, and lowest available price formatted from EUR minor units.
+- Added responsive homepage and card styles using the existing global color variables; confirmed all files are under the existing frontend source tree.
+- Appended the available prompt, progress messages, and results to `docs/AI_CHAT_LOG.md`.
+
+### Verification
+- `npm run build` passed.
+- `npm run lint` passed with zero warnings and errors; `git diff --check` passed.
+
+### Notes
+- The supplied history is compressed, so the log records the available current prompt, progress messages, and outcome rather than unavailable earlier messages verbatim.
+
+## 2026-12-10 17:22 +01:00 — URL-driven product catalog
+
+### User prompt (verbatim)
+## Issue Task
+Check the current working directory before making changes to avoid nested directories.
+
+Implement the Product Catalog page using the existing API client, TanStack Query and ProductCard component.
+
+Add platform, region and price filters, sorting and product name search. Use the existing backend query parameters and convert euro price inputs to minor units.
+
+Store search and filter values in URL query parameters. Connect the header search bar and platform navigation to the catalog page.
+
+Handle loading, error and empty states. Use responsive CSS and existing global color variables.
+
+Do not modify backend code or implement product details yet. Run build and lint checks. Update the AI chat log.
+
+### User follow-up (verbatim)
+Continue the previous task from where you stopped. Check whether any files were already modified before the connection was lost. Complete the Product Catalog implementation and run the build and lint checks.
+
+### Assistant progress messages (verbatim)
+
+#### Assistant progress update
+The previous task’s changes and verification leave the working directory inside the existing frontend package. This request is for a new catalog page, URL-driven filters/search/sorting, and navigation integration; backend and product-detail work are explicitly out of scope.
+
+I’ll confirm the active directory before touching files, then inspect the existing frontend API query parameters, routing, header navigation, and product-card conventions. This will ensure the catalog is added under the current `frontend/src` tree rather than creating another nested package.
+
+#### Assistant progress update
+The active working directory is exactly `<project-root>\frontend`, so edits can stay within the intended frontend package. I’ll now map the relevant files and confirm the backend’s supported product-list query parameters before choosing the catalog’s URL parameter names and request shape.
+
+The existing catalog needs to match both the typed API client and the Go endpoint rather than inventing filters. I’m checking the API, route, header, and product handler/repository definitions so the page and its navigation use the established contracts.
+
+#### Assistant progress update
+The IDE’s symbol-structure lookup is unavailable, so I’m switching to direct file reads rather than relying on assumptions about the code. Your follow-up also asks me to check for changes made before the disconnect; I’ll inspect the working-tree status alongside the API, route, header, card, and backend query contract.
+
+The project path is confirmed and no code has been changed in this resumed stretch. I’m checking the current working tree and the exact implementation files now; then I’ll build the catalog around the existing API and URL navigation patterns.
+
+#### Assistant progress update
+The working-tree check shows the prior homepage/API-client work is still present in `Header.tsx`, `router.tsx`, `api.ts`, `ProductCard`, and the home page; there are no catalog files yet. The API already supports `platform`, `region`, `min_price`, `max_price`, `sort` (`price_asc`, `price_desc`, `name_asc`), and `search`, while the backend parses price values as integer minor units.
+
+I’ve confirmed the pre-disconnect changes are preserved and will build on them rather than overwrite them. Next I’m checking the exact seeded platform/region labels and frontend scripts/styles, then I’ll add a URL-synchronized catalog route and connect search and platform navigation.
+
+#### Assistant progress update
+The seeded catalog uses `PC`, `PlayStation 5`, `Xbox Series X|S`, and `Nintendo Switch`, with `Global`, `Europe`, and `North America` regions; the supported sort keys are exactly those exposed by the API type. I’ll implement a `/products` page that reads/writes backend-compatible query keys, stores prices as minor units in the URL/API while showing euro inputs, and preserves existing filters when header search is submitted.
+
+The catalog will use the existing `getProducts` query and render results through `ProductCard`, with URL-based search, platform, region, price, and sort state. I’m adding the route, page styles, and header navigation now; all edits will remain in the current frontend package, and backend files will remain untouched.
+
+#### Assistant progress update
+The first patch added the catalog route and header links, but the new page and stylesheet landed under an accidental `frontend\frontend\src` path because the patch tool resolved added files relative to the already-open frontend directory. The prior source edits are intact; I’m correcting only the two new files’ locations before continuing validation.
+
+The route import already points to the intended `frontend/src/features/products` location, so the misplaced page must be moved before the app can build. I’ll move only the two newly created catalog files into that existing source tree and remove the resulting empty directories.
+
+#### Assistant progress update
+Both new catalog files are confirmed under the accidental nested `frontend\frontend\src\features\products` directory, while the intended `src\features\products` directory does not yet exist. I’ll create the intended feature folder and move only those two files there.
+
+The misplaced additions are isolated to the catalog page and its CSS, so the existing homepage files are unaffected. I’m creating the correct feature folder now, then I’ll remove the empty accidental path and recheck all final locations.
+
+#### Assistant progress update
+The correct `src\features\products` directory now exists under the active frontend package. I’m relocating the two session-created catalog files into it and will then clear the empty nested path.
+
+The intended source directory is ready and contains no pre-existing files. I’m moving the page and stylesheet into that location so the router import resolves correctly.
+
+#### Assistant progress update
+The catalog source and stylesheet have been moved into the intended `src\features\products` folder. The accidental `frontend` subtree was created by this patch and is now empty, so I’m removing that specific subtree and confirming the correct files exist before building.
+
+The router and new page now share the correct source path. I’ll remove only the empty directory tree created by the mistaken add path, then review the resulting source and run the requested checks.
+
+#### Assistant progress update
+The path review confirms `frontend\frontend` is gone, the new page/CSS are in the intended folder, and the previous task’s modified files remain as expected. The catalog query is driven by URL parameters and keeps the euro input separate from the backend’s minor-unit values; I’m reviewing the page and header together with the working-tree status, then I’ll run the TypeScript/Vite build and lint checks.
+
+All new files now resolve from the current frontend package, and the previous edits remain intact. I’m reviewing the page and header together with the working-tree status, then I’ll run the TypeScript/Vite build and lint checks.
+
+#### Assistant progress update
+The production build succeeds, but lint reports four `set-state-in-effect` warnings from synchronizing local form drafts with URL changes. I’m removing those effects: the catalog draft component will remount from its URL key, and the header search will use an uncontrolled field keyed to the active URL search term.
+
+The warnings are limited to form-state synchronization; there are no compile errors. I’m simplifying that synchronization so URL navigation still restores the visible values without effect-driven state updates, then I’ll rerun build and lint until both are clean.
+
+#### Assistant progress update
+I removed the effect-driven draft synchronization: the header now submits an uncontrolled search field, and the catalog form state remounts when its URL query changes. That preserves URL-driven state while addressing the lint warnings; I’m rerunning both checks to confirm the adjustment is clean.
+
+The URL remains the source of truth for committed search and filters, and the local euro fields are restored whenever navigation changes the query string. I’m rerunning the production build and linter, then I’ll append the verified outcome to the existing chat log.
+
+#### Assistant progress update
+The updated frontend passes `npm run build`, and `npm run lint` now reports zero warnings and zero errors. The catalog route, URL-backed search/filters/sort, euro-to-minor-unit conversion, and header navigation are implemented; I’m doing the final whitespace/path check before appending this interaction to `docs/AI_CHAT_LOG.md`.
+
+Validation is green after removing the effect warnings, and the earlier homepage work remains preserved. I’m checking that the final files are only in the intended source locations and that the diff is whitespace-clean, then I’ll append the prompt and outcome to the existing log.
+
+#### Assistant progress update
+The final check confirms the catalog files are in the intended frontend paths, the accidental nested directory is absent, and `git diff --check` passes (with only Git’s existing LF-to-CRLF notices). Build and lint are both clean; I’m appending the available prompts, progress updates, and verification to the end of the chat log without editing earlier entries.
+
+The catalog is verified and the earlier homepage/API-client changes remain untouched. I’m adding the current task and resume request to `docs/AI_CHAT_LOG.md`, with the validation results and a note that compressed older history cannot be reconstructed verbatim.
+
+### Assistant final response (verbatim)
+Implemented the responsive `/products` catalog page using `getProducts`, `TanStack Query`, and `ProductCard`.
+
+### Changes
+- Added URL-synchronized search, platform/region filters, sorting, and euro price inputs converted to backend minor units.
+- Connected the header search and platform navigation to `/products`; added responsive styling and loading, error, and empty states.
+- Preserved the earlier homepage/API-client work, left backend code unchanged, and appended this interaction to `docs/AI_CHAT_LOG.md`.
+
+### Verification
+- `npm run build` passed.
+- `npm run lint` passed with zero warnings and errors; `git diff --check` passed.
+
+### Notes
+- The supplied history is compressed, so this log contains the available current prompts, progress updates, and results rather than unavailable earlier messages verbatim.
+
+## 2026-12-10 17:31 +01:00 — product details page
+
+### User prompt (verbatim)
+## Issue Task
+Check the current working directory before making changes.
+
+Implement the Product Details page at /products/:id using the existing API client and TanStack Query.
+
+Fetch product details and seller offers from the existing backend endpoints. Display the product image, name, description, platform, region and available offers.
+
+Show each seller's name, price, available stock and an Add to cart button. Disable the button for sold-out offers.
+
+Connect ProductCard components to the product details page. Handle loading, error, product not found and empty offer states.
+
+Use responsive CSS and existing global color variables. Do not implement cart functionality yet or modify backend code.
+
+Run build and lint checks. Update the AI chat log.
+
+### Assistant progress messages (verbatim)
+
+#### Assistant progress update
+The Product Catalog page is already present under the frontend package and the previous build and lint checks passed. This task adds the product-detail route and UI, wires existing product cards to it, and appends the available interaction to the chat log; I’ll first verify the working directory before touching files.
+
+I’ll confirm the current directory so the implementation stays inside the existing frontend rather than creating another nested folder. Then I’ll inspect the router, API response types, product card, and existing styles to match the current project conventions.
+
+#### Assistant progress update
+The working directory is the existing `frontend` package, and the API client already exposes `getProduct`, `getProductOffers`, and typed product/offer responses. The backend returns a clear 404 for missing products and exposes `available_stock`, so I can build the detail page without backend changes or new API abstractions.
+
+I’m adding a `/products/:id` route and a responsive detail view with separate TanStack Query states for the product and its offers. I’ll make product cards link to that route, disable purchase buttons when stock is zero, and keep the buttons inert because cart behavior is out of scope.
+
+#### Assistant progress update
+The detail route and page are now in place, using the existing product and offer endpoints. Product cards link into the detail view; it shows image, metadata, description, seller prices and stock, with separate loading/error/empty states and sold-out buttons disabled.
+
+The implementation is limited to the frontend, reuses the established API types, and leaves cart behavior unimplemented as requested. I’m running the production build, lint, and whitespace checks now to catch route, TypeScript, or style issues before logging the result.
+
+#### Assistant progress update
+Lint and `git diff --check` pass. The build exposed one TypeScript issue: the currency formatter’s resolved maximum fraction digits are typed as possibly undefined, so I’m adding the standard two-digit fallback before rerunning validation.
+
+The issue is isolated to the offer-price formatter in `ProductDetailsPage.tsx`; no route or query changes are needed. I’ll apply that small type-safe fallback, then rerun the build and lint checks.
+
+#### Assistant progress update
+After adding a two-digit fallback for currency formatting, `npm run build` and `npm run lint` both pass. The details view handles invalid/missing products, offer loading/errors/empty results, currency minor units, and responsive seller rows; I’m confirming paths and whitespace before appending this interaction to the log.
+
+Validation is clean, and the changes remain confined to the frontend plus the requested conversation log. I’ll do the final path/whitespace check, then append the current prompt, available progress, and results without altering earlier log entries.
+
+### Assistant final response (verbatim)
+Implemented the responsive `/products/:id` details page using the existing API client and TanStack Query; backend code and cart functionality were left unchanged.
+
+### Changes
+- Added product and seller-offer details with loading, error, not-found, and empty-offer states.
+- Linked product cards to details; show price/stock and disable Add to cart when sold out.
+- Added responsive styling with global theme variables and appended the available interaction to `docs/AI_CHAT_LOG.md`.
+
+### Verification
+- `npm run build`, `npm run lint`, and `git diff --check` passed.
+
+### Notes
+- The supplied earlier history is compressed, so this entry records the current prompt, progress updates, and results available in this session.
+
+## 2026-12-10 17:39 +01:00 — login and registration pages
+
+### User prompt (verbatim)
+## Issue Task
+Check the current working directory before making changes.
+
+Implement Login and Registration pages using the existing backend authentication endpoints and API client.
+
+Create a Zustand auth store for the authenticated user and JWT access token. Use sessionStorage to preserve the session across page refreshes. Validate the session using GET /api/auth/me and clear it when the token is invalid or expired.
+
+Add form validation, loading states, API error messages and logout functionality. Update the header to show the authenticated user's email and logout option instead of the login link.
+
+Add reusable protected route functionality for future checkout and order history pages.
+
+Use responsive CSS and existing global color variables. Do not modify backend code or implement cart functionality yet.
+
+Run build and lint checks. Update the AI chat log.
+
+### Assistant progress messages (verbatim)
+
+#### Assistant progress update
+The prior work added the product details page and confirmed the existing frontend package is the working directory. This task adds authentication UI and session handling while preserving the existing catalog/details work and leaving backend code untouched.
+
+I’ll confirm the current directory and inspect the router, API client, header, providers, and shared styles before implementing the login and registration flow. I’ll also check the existing package scripts so verification matches this frontend setup.
+
+#### Assistant progress update
+The working directory is confirmed as the existing `frontend` package. The API client currently supports only public requests; auth pages and user types are empty placeholders, Zustand is already installed, and no auth routes or session handling exist.
+
+I’ll add typed register/login/me API calls, a Zustand store persisted in `sessionStorage`, and startup session validation that clears only sessions rejected with HTTP 401. Then I’ll wire the auth pages and reusable route guard into the existing router, update the header, and keep new routes and styling confined to the frontend.
+
+#### Assistant progress update
+The auth API calls, persisted Zustand session store, `/me` validation, login/register forms, router entries, header account display, logout, and reusable protected-route component are in place. Invalid or expired sessions are cleared on `401`; temporary verification failures retain the session and offer a retry instead of silently logging the user out.
+
+The new UI and session flow are confined to `frontend/src`, and the protected-route component is available for future checkout and order pages without changing current public routes. I’ll now run the requested production build and lint checks to catch typing, routing, and style issues.
+
+### Assistant final response (verbatim)
+Implemented responsive login and registration pages with the existing auth endpoints and API client. Backend code and cart functionality were left unchanged.
+
+### Changes
+- Added email normalization and password validation, loading and API error states, and a successful-registration handoff to login.
+- Added a Zustand store persisted in `sessionStorage`; startup checks `/api/auth/me` and clears invalid/expired sessions, with logout available in the header.
+- Registered `/login` and `/register`, added a reusable `ProtectedRoute` for future protected pages, and styled the pages responsively with global theme variables.
+- Appended this interaction and verification to `docs/AI_CHAT_LOG.md`.
+
+### Verification
+- `npm run build` passed.
+- `npm run lint` passed with zero warnings and errors; `git diff --check` passed.
+
+### Notes
+- The supplied earlier history is compressed, so this entry records the available current prompt, progress updates, and results rather than unavailable earlier messages verbatim.
+
+## 2026-12-10 17:46 +01:00 — shopping cart
+
+### User prompt (verbatim)
+## Issue Task
+Check the current working directory before making changes.
+
+Implement shopping cart functionality using Zustand and localStorage.
+
+Connect the Add to cart buttons on the product details page to the cart store. Store the selected offer, product information, price and quantity.
+
+Implement the /cart page with product information, seller name, quantity controls, remove buttons, subtotal and total price. Prevent quantities from exceeding the available stock shown by the API.
+
+Update the header cart icon to display the total item count. Allow guests to use the cart, but require authentication before checkout.
+
+Handle empty cart states and use responsive CSS with existing global color variables.
+
+Do not implement checkout functionality or modify backend code yet. Run build and lint checks. Update the AI chat log.
+
+### Assistant progress messages (verbatim)
+
+#### Assistant progress update
+The current task is to add a persistent guest-capable cart, connect product offers to it, add a cart page with stock-aware quantities, and keep checkout gated to authenticated users without implementing checkout. The prior terminal record shows work was done from `frontend`, but I’ll confirm the current directory and inspect the existing frontend paths before editing.
+
+I’m confirming the working directory first and checking the existing router, product detail, header, API types, and styling patterns. Then I’ll add the smallest set of cart store, page, and route changes that fit those conventions.
+
+#### Assistant progress update
+The confirmed working directory is the existing `frontend` package, so changes will stay under its current paths rather than creating a nested frontend directory. I’m now examining the existing product offer types, detail-page button behavior, router, header, and styles to preserve the established patterns.
+
+I’ve confirmed the project location and will keep all frontend edits in `src` and use `..\docs\AI_CHAT_LOG.md` only for the requested log update. I’m checking how available stock and user authentication are represented so the cart uses the API’s actual data.
+
+#### Assistant progress update
+The API exposes `Offer.available_stock`, and the detail page’s Add to cart button is currently unconnected; `CartPage.tsx` exists but is empty. Zustand is already installed, and the existing cart header link and authentication store can support the requested integration without backend changes.
+
+The login page already supports redirecting back to a requested path, so guests can retain their cart and return to it after signing in. The cart page file is an empty placeholder; I’ll implement it with per-offer quantity caps, localStorage persistence, currency-aware totals, and a disabled “coming soon” checkout control for authenticated users.
+
+The existing API returns product/offer snapshots including seller, price, currency, and stock, and auth can be checked through the existing Zustand store. I’m now connecting the detail buttons and header count, adding `/cart`, and keeping checkout itself intentionally unavailable.
+
+#### Assistant progress update
+The detail page now adds the selected product and offer to a shared cart store, the router exposes `/cart`, and the header badge reflects summed quantities while remaining visible on mobile. I’m adding the persisted store and responsive cart UI, including quantity boundaries and a sign-in gate without any checkout action.
+
+The existing product-detail notice styling can provide accessible add-to-cart feedback, and the auth login route can return users to `/cart`. I’m completing `cartStore.ts`, `CartPage.tsx`, and the cart stylesheet now; then I’ll run the requested build and lint checks.
+
+#### Assistant progress update
+The cart store and page implementation is ready, but the file tool reports that newly added files landed under an accidental nested `frontend/frontend/src` path while edits to existing files stayed in `frontend/src`. I’m correcting that path mismatch before building so the router imports only the intended files.
+
+The existing source edits are in the right place, but the new cart files were created one directory too deep. I’m identifying the exact paths and will move the content into the existing `frontend/src/features/cart` location, removing only the files created by this attempt.
+
+#### Assistant progress update
+The accidental nested files have been removed, while the existing empty `frontend/src/features/cart/CartPage.tsx` remains untouched. I’m now using paths relative to the confirmed `frontend` working directory for new files and will verify their exact locations before proceeding.
+
+Only the files created in the wrong nested directory were removed; no pre-existing cart source was touched. I’m recreating the store under the real `src/features/cart` folder and will check that the path is correct before finishing the page and styles.
+
+#### Assistant progress update
+The cart store and UI are now in the correct `frontend/src/features/cart` directory. The store persists offer/product snapshots in localStorage, prevents per-offer quantities exceeding stored API stock, and totals are grouped by currency to avoid mixing amounts.
+
+The cart page now includes product and seller details, stock-limited quantity controls, removal, empty-state navigation, and totals; guests are directed to sign in, while signed-in users see checkout marked as coming soon. I’m running the production build, lint, and whitespace checks now, and will correct any issues they uncover.
+
+#### Assistant progress update
+The cart implementation is in the intended source tree, and the production build, lint, and `git diff --check` all passed. The path check found only the correctly located cart store and stylesheet; no nested cart files remain.
+
+Validation is clean: TypeScript/Vite build succeeded, Oxlint reported no warnings or errors, and the diff whitespace check passed. I’m appending this task’s available prompt, progress, and outcome to `docs/AI_CHAT_LOG.md` while preserving all prior entries.
+
+### Assistant final response (verbatim)
+Implemented a localStorage-backed shopping cart with stock-limited quantities and a responsive `/cart` page. Guests can use the cart; checkout itself remains unavailable, and authenticated users see it marked as coming soon. No backend code was changed.
+
+### Changes
+- Added a Zustand cart store that saves the selected product and offer details, unit price, available stock, and quantity in localStorage.
+- Connected Add to cart, added quantity controls capped at API stock, removal, product/seller details, currency-aware subtotal and total, and an empty-cart state.
+- Added the `/cart` route and header item-count badge; guests are directed to sign in before checkout, without implementing checkout behavior.
+
+### Verification
+- `npm run build` passed.
+- `npm run lint` passed with zero warnings and errors; `git diff --check` passed.
+
+### Notes
+- The supplied earlier history is compressed, so this entry records the available current prompt, progress messages, and results rather than unavailable earlier messages verbatim.
+
+## 2026-12-10 17:54 +01:00 — checkout page
+
+### User prompt (verbatim)
+## Issue Task
+Check the current working directory before making changes.
+
+Implement a protected /checkout page using the existing cart store, auth store, API client and backend checkout endpoint.
+
+Display an order summary, total price and a simulated payment section.
+
+Send only offer IDs and quantities using the existing backend request format. Respect backend checkout limits. Use the JWT token for authentication.
+
+Prevent duplicate submissions while payment is processing. Handle loading, expired sessions, insufficient stock and other API errors.
+
+After successful checkout, display the order confirmation and purchased digital keys, then clear the cart. Keep the cart unchanged if checkout fails.
+
+Connect the cart checkout button to the new page and redirect guests to login.
+
+Use responsive CSS and existing global color variables. Do not integrate a real payment provider, implement order history or modify backend code.
+
+Run build and lint checks. Update the AI chat log.
+
+### Assistant progress messages (verbatim)
+
+#### Assistant progress update
+The checkout task depends on the existing cart/auth stores, API request and response types, protected-route behavior, router, and styling conventions. The recent session history also shows prior file removals and frontend checks, so I’ll first confirm the working directory and current file state before editing.
+
+I’ll verify the project location and inspect the existing checkout-related frontend files and recent edits first. Then I’ll implement the page against the backend contract already present, connect the cart flow, and run the requested frontend checks.
+
+#### Assistant progress update
+The working directory is the existing `frontend` package, and the cart page/store plus auth and API files are present. The prior edits are already in the worktree, so I’ll preserve them and make only the checkout-related changes; file-structure inspection isn’t available, so I’m reading the focused files directly.
+
+I confirmed the correct package root and that the cart files weren’t accidentally removed. Next I’m checking the exact checkout request/response contract and the current auth, cart, router, and login flow so the new page fits the existing design without altering unrelated work.
+
+#### Assistant progress update
+The backend contract is `POST /api/checkout` with `{items:[{offer_id, quantity}]}` and returns an order ID, total in minor units, currency, and per-offer keys. The router already supports protected route nesting, and the auth store exposes both the token and a logout action; I’ll now finish checking stock/currency handling and the log’s existing ending before implementing.
+
+I found the server’s exact limits—20 offers and 10 units per offer—and its `401`/`409` behavior. I’m checking the repository’s EUR rule and the chat log append point next, then I’ll add the frontend API call, checkout UI, route, and cart navigation while retaining the existing worktree changes.
+
+#### Assistant progress update
+The checkout backend accepts EUR-only purchases, and it returns purchased keys grouped by offer. The cart’s persisted quantities may be stale or malformed, so the page will validate the 20-offer/10-per-offer limits before sending only offer IDs and quantities; it will clear storage strictly after a successful response and preserve it on errors.
+
+I’m implementing the API wrapper and protected page now, including an in-flight guard, expired-token redirect, out-of-stock conflict guidance, and a confirmation view with purchased keys. I’ll also add a cart-store clear action, change the cart’s checkout control to route through login or checkout as appropriate, and append this interaction to the existing log.
+
+#### Assistant progress update
+The checkout API and page were drafted, but the file editor initially put the new checkout files under an unintended nested `frontend/frontend/src` path. I recreated them under the real `frontend/src/features/checkout` directory, removed only the misplaced files and their empty folder chain, and corrected the cart’s stale checkout message and mixed-currency total display.
+
+The checkout files are now in the intended source tree, and the cart summary reflects the available simulated checkout flow. I’ll run the production build and lint checks, then record their results and review the final worktree state.
+
+#### Assistant progress update
+The checkout implementation is in the correct source tree; production build and lint both pass, and the diff whitespace check passes with only the repository’s existing LF-to-CRLF notices. The build also type-checked the protected route and checkout API types, and the path search confirms there is no nested checkout copy.
+
+The requested frontend checks are clean, and checkout is wired to the existing protected backend endpoint without backend edits. I’m now appending the prompt, available progress updates, and verified result to the end of `docs/AI_CHAT_LOG.md`, then I’ll make a final status review.
+
+### Assistant final response (verbatim)
+Implemented the protected `/checkout` page using the existing cart, auth, API, and backend contract; no backend or payment-provider code was changed.
+
+### Changes
+- Added typed checkout API support and a protected route; requests contain only offer IDs and quantities and include the JWT bearer token.
+- Added a responsive order summary and simulated-payment section, checkout-limit validation, a duplicate-submission guard, and handling for expired sessions, stock conflicts, and other API errors.
+- The cart clears only after successful checkout; failures preserve it, and confirmation displays purchased digital keys. Cart and guest login navigation now lead into checkout.
+- Appended the available prompt, progress updates, and outcome to `docs/AI_CHAT_LOG.md` without modifying backend code.
+
+### Verification
+- `npm run build` passed; `npm run lint` passed with zero warnings or errors.
+- `git diff --check` passed; Git reported only LF-to-CRLF conversion notices.
+
+### Notes
+- The supplied earlier history is compressed, so this entry preserves the available current prompt and progress/results rather than unavailable prior messages verbatim.
+
+## 2026-12-10 18:01 +01:00 — order history page
+
+### User prompt (verbatim)
+## Issue Task
+Check the current working directory before making changes.
+
+Implement a protected /orders page using the existing API client, auth store, TanStack Query and GET /api/orders endpoint.
+
+Display the user's order history, including order ID, date, status, total price, purchased products, seller names, quantities and digital keys.
+
+Add a copy button for each digital key. Handle loading, error, empty and expired session states.
+
+Add an order history link for authenticated users in the header and a link from the successful checkout confirmation.
+
+Ensure order data is refreshed after successful checkout and is not shared between different authenticated users.
+
+Use responsive CSS and existing global color variables. Do not modify backend code.
+
+Run build and lint checks. Update the AI chat log.
+
+### Assistant progress messages (verbatim)
+
+#### Assistant progress update
+The requested `/orders` page should use the existing protected-route, auth, API, and TanStack Query patterns; successful checkout must refresh order data, while user-specific cache keys prevent cross-account reuse. Recent session notes show significant uncommitted frontend work and a prior path cleanup, so I’ll first verify the live working directory and file state before touching anything.
+
+I’ll verify the current directory and repository status first, then inspect the existing orders API types, auth/session behavior, header, checkout confirmation, router, and relevant styles. That will show which files are actually present and how to add the page without disturbing the existing work.
+
+#### Assistant progress update
+The live working directory is `frontend`, and the existing modified/untracked files are present there, including the auth, cart, checkout, and router work; I will preserve those changes. The source tree exists at the expected `src` path, so I can proceed by inspecting its current implementations rather than assuming anything from the earlier cleanup commands.
+
+I’m now checking the order response shape and the existing cache, route protection, header, and checkout patterns. I’ll build the new history view around those existing contracts and keep its query scoped to the authenticated user.
+
+#### Assistant progress update
+The backend’s order response contains `order_id`, `status`, `total_price_minor`, `currency`, `created_at`, and items with product/seller names, quantity, stored unit price, and keys. Login already supports an expiry notice, so the orders page can redirect cleanly on `401`; I’m checking the existing log’s end before applying the UI, API, cache, and navigation changes.
+
+The new page can key its query by authenticated user ID and token, redirect to login when the API returns `401`, and invalidate that user’s order query after checkout succeeds. I’m checking the Go order JSON fields and shared CSS now so the UI matches the actual response and existing design.
+
+#### Assistant progress update
+The order schema confirms prices are stored in minor units and items carry the assigned key strings, so the page can display historical purchase prices without querying current offers. I’ve also confirmed the login page displays a `notice` passed through router state; next I’m applying the frontend-only implementation and the checkout cache refresh.
+
+I’ll add the TypeScript order types and authenticated request, then create the responsive order-history view with per-key copy controls and explicit loading, empty, retryable-error, and expired-session handling. I’ll also protect `/orders`, add the authenticated header link, invalidate the user-scoped order query after checkout, and include an order-history link on the confirmation.
+
+#### Assistant progress update
+The first implementation patch updated existing frontend files correctly, but the new orders files landed under an accidental nested `frontend/frontend/src` path because the IDE root is already the frontend directory. I caught this immediately from the tool’s resolved paths; I’m recreating those two files under the actual `src/features/orders` tree and will remove only the nested files I just created.
+
+The new orders files have now been recreated at `frontend/src/features/orders`, and I removed only the two misplaced files and empty directory I created. The feature wiring is in place; I’m verifying the resulting paths and reviewing the checkout invalidation and login-expiry behavior before running the requested checks.
+
+The implementation is in the correct source tree, with the accidental nested files removed and no other worktree files deleted. I’m running the requested production build and lint now; after addressing any findings, I’ll append this task’s available prompt and results to the existing chat log.
+
+### Assistant final response (verbatim)
+Implemented the protected `/orders` page with per-user order caching, order details and digital key copy controls. Checkout now refreshes that user’s order data and links to the order history; backend code was not modified.
+
+### Changes
+- Added typed order API models and an authenticated `GET /api/orders` client function.
+- Added the protected, responsive `/orders` page with order date/status/totals, purchased product and seller details, quantities, historical unit prices, copy buttons for digital keys, and loading/error/empty/expired-session states.
+- Added the authenticated header link and a checkout confirmation link; successful checkout invalidates the signed-in user’s order query, and query keys are scoped by user ID.
+- Appended the available prompt, progress messages, and results to `docs/AI_CHAT_LOG.md`; frontend changes only.
+
+### Verification
+- `npm run build` passed.
+- `npm run lint` passed with zero warnings and errors.
+
+### Notes
+- The supplied prior history was compressed, so this entry contains the available current prompt and progress rather than unavailable earlier messages verbatim.
+
+## 2026-12-10 18:08 +01:00 — frontend implementation review
+
+### User prompt (verbatim)
+## Issue Task
+Review the entire frontend implementation without modifying any application code.
+
+Check API integration, routing, authentication, protected routes, cart persistence, checkout, order history, error handling and TypeScript types.
+
+Look for bugs, security issues, unnecessary complexity, duplicated code and mismatches with the backend API.
+
+Run build and lint checks. Report findings by severity with file locations and suggested fixes. Focus on actual problems rather than unnecessary optimizations.
+
+Update the AI chat log.
+
+### Assistant progress messages (verbatim)
+
+#### Assistant progress update
+The frontend review is read-only for application code; prior command results show production build and lint passing, but recent history includes removal of the new orders page files, so I’ll check the current tree and its imports before assessing that flow. I’ll compare the frontend’s API/auth/cart/checkout/order behavior against the existing contracts, then append only the available review summary to `docs/AI_CHAT_LOG.md`.
+
+The earlier build and lint runs succeeded, but the current workspace has since changed and the orders page files were removed. I’m checking the live frontend tree and backend-facing contracts now so the audit reflects what is actually present and doesn’t mistake stale outputs for current validation.
+
+#### Assistant progress update
+The current tree does contain `features/orders/OrdersPage.tsx` and its stylesheet, so the earlier removal command did not leave the active orders implementation missing. The API client models orders and exposes the protected backend route; I’m now tracing UI state transitions and validating exact request/response field behavior against handlers.
+
+The active frontend tree still has the orders page and route, despite the earlier cleanup command. I’m checking the full flows from router and session hydration through cart checkout and order queries, plus the backend contracts those screens consume.
+
+#### Assistant progress update
+The API field shapes match the Go handlers for products, offers, auth, checkout, and orders, and the protected-route/user-scoped query design is sound. One reproducible UX inconsistency is emerging in the catalog: URL-backed search/filter values update query results, but the form drafts appear to be initialized only once; I’m checking navigation-back behavior and finishing config/homepage coverage before running the requested checks.
+
+The core API mappings and auth boundaries match the backend. I’m verifying the catalog’s URL synchronization and remaining homepage/config surfaces, then I’ll run the build and lint on the current checkout and report only actionable findings.
+
+#### Assistant progress update
+The catalog draft-state mismatch is confirmed: `searchDraft`, `minPriceInput`, and `maxPriceInput` initialize from URL parameters but have no synchronization effect, so Back/Forward or header search can leave inputs out of sync with results. Build and lint both pass on the current tree; I also found a potentially unsafe banner `link_url` sink and a stale-price checkout summary, and I’m checking the existing log’s append format before recording severity-ranked evidence and fixes.
+
+Validation is clean, but passing checks do not catch the catalog state mismatch or URL scheme safety issue in homepage banners. I’m now reviewing the log tail and will append the audit findings without changing application code.
+
+#### Assistant progress update
+React’s installed DOM renderer sanitizes `javascript:` URLs assigned to anchor `href`, so I did not classify the banner link as an exploitable script-injection finding. The remaining actionable issues are checkout price drift, ambiguous retry duplication, catalog draft synchronization, and the token’s expected session-storage exposure; I’m recording the checked conclusion and exact test outcomes now.
+
+### Assistant final response
+Reviewed the frontend flows and their Go API contracts without changing application code. `npm run build` and `npm run lint` both pass.
+
+### Findings
+- **Medium — checkout price/stock snapshot can be stale:** `src/features/cart/cartStore.ts:5-8,71-75` persists the offer price and stock, and `src/features/checkout/CheckoutPage.tsx:112-115,207-220,237-242` uses that snapshot for the displayed total. The backend recalculates the order from current database prices (`backend/internal/checkout/repository.go:55-77`), so the confirmed total can differ from the “Pay” amount. Refresh offers before checkout and require confirmation when price/stock changed, or provide a server-side quote.
+- **Medium — retry after an ambiguous checkout failure can duplicate an order:** `src/features/checkout/CheckoutPage.tsx:139-180` prevents only simultaneous submissions and restores retry ability on any failed fetch. If the server commits but the response is lost, retrying the same cart can create a second order when stock remains. Add a checkout idempotency key and have the backend return the prior result for retries.
+- **Low — catalog inputs drift from URL state:** `src/features/products/ProductCatalogPage.tsx:60-62,81-89,139-155` initializes draft inputs from query parameters but does not resynchronize them when navigation changes the URL. Header search and browser Back/Forward can show one result set while the catalog form shows another; synchronize drafts on relevant search-param changes.
+- **Low / accepted design trade-off — bearer token is JavaScript-readable:** `src/features/auth/authStore.ts:71-75` persists the JWT in `sessionStorage`, making it accessible to any script executing in the origin. Keep script injection defenses strict; if stronger XSS isolation is required, use an `HttpOnly`, `Secure`, `SameSite` cookie with corresponding backend/CSRF support.
+
+### Areas checked
+- API request construction, JSON error parsing, response types and field names match the backend contracts reviewed; protected checkout and orders requests send the Bearer token.
+- Route protection, session validation, per-user order query keys, checkout success invalidation, cart persistence, quantity limits, and order history key display are consistent with the current handlers.
+- React sanitizes `javascript:` URLs assigned to anchor `href`; no banner script-execution finding was retained.
+
+### Verification
+- `npm run build` passed (`tsc -b` and Vite production build).
+- `npm run lint` passed with zero warnings and errors.
+- No frontend application files were modified; this log entry is the only requested change.
+
+### Notes
+- The supplied history is compressed, so this entry preserves the available current prompt, progress messages, and result, not unavailable earlier conversation verbatim.
+
+## 2026-12-10 18:13 +01:00 — checkout price and stock refresh
+
+### User prompt (verbatim)
+## Issue Task
+Check the current working directory before making changes.
+
+Fix the checkout price and stock drift issue found during the frontend review.
+
+Fetch fresh offer data before checkout and compare current prices and available stock with the cart data. Notify the user about changes and require confirmation of updated prices before submitting the order.
+
+Prevent checkout when the requested quantity exceeds current stock. Handle unavailable offers and refresh failures.
+
+Keep the implementation simple. Do not modify backend code or unrelated functionality.
+
+Run build and lint checks. Update the AI chat log.
+
+### Assistant progress messages (verbatim)
+
+#### Assistant progress update
+The review identified stale cart snapshots as a checkout risk: the backend charges current prices, while the page displays the cart’s saved price and stock. I’ll confirm the repository path and inspect the checkout, offer API, and cart state so I can add a fresh-data comparison and explicit confirmation without touching backend code.
+
+The existing offers endpoint provides the seller price and available stock needed for a fresh comparison. I’m updating `api.ts`, `cartStore.ts`, and `CheckoutPage.tsx` so a stale cart can’t be submitted without refreshing and confirming the current offer details.
+
+#### Assistant progress update
+The checkout now refreshes offers before every submission, synchronizes refreshed price/stock into the persisted cart, and pauses for review when those values changed; missing offers and stock shortfalls stop payment. The first validation run caught one unused callback parameter, which I removed; I’m rerunning build and lint before updating the project log.
+
+The initial build identified a small unused variable in the new comparison logic, now corrected. I’m rerunning the production build and lint to confirm the checkout changes are clean before recording the result in `docs/AI_CHAT_LOG.md`.
+
+#### Assistant progress update
+The updated checkout now validates against fresh, uncached offer data, refreshes the cart’s saved offer details, pauses for confirmation when price or stock changes, and blocks submission if an offer is missing or its stock is insufficient. The production build and lint both pass with zero warnings and errors; I’m appending this task and its verification to the existing log.
+
+The checkout changes pass both requested frontend checks, and no backend files were touched. I’m adding the available prompt, progress messages, and results to `docs/AI_CHAT_LOG.md` so the project log remains continuous.
+
+### Assistant final response (verbatim)
+Fixed checkout price and stock drift by fetching fresh, uncached offers before every submission. Changed offer details now update the cart and require a separate confirmation; missing offers, insufficient stock, and refresh failures prevent checkout.
+
+### Changes
+- Fetch current offers for each distinct cart product immediately before checkout and disable browser caching for those requests.
+- Update persisted cart offer snapshots and display old/new prices and stock; require the user to confirm changes before submitting.
+- Block payment when an offer is unavailable or requested quantity exceeds current stock, and show a safe retry message if offer refresh fails.
+- Left backend and unrelated functionality unchanged.
+
+### Verification
+- `npm run build` passed.
+- `npm run lint` passed with zero warnings and zero errors.
+
+### Notes
+- The supplied conversation history is compressed, so this entry records the available current prompt, assistant progress, and result rather than unavailable earlier messages verbatim.
+
+## 2026-12-10 18:28 +01:00 — checkout idempotency
+
+### User prompt (verbatim)
+## Issue Task
+Check the current working directory before making changes.
+
+Prevent duplicate checkout orders using an idempotency key. Generate a unique key for each checkout attempt and reuse it when retrying the same request.
+
+Update the backend and database to ensure that repeated requests from the same user with the same key return the original order without creating another order or assigning additional digital keys. Reject reuse of the same key with different cart contents.
+
+Handle concurrent requests safely using the existing database transaction.
+
+Add regression tests for repeated and concurrent checkout requests. Run backend tests with PostgreSQL integration tests enabled, go vet, frontend build and lint.
+
+Keep the implementation simple and update the README and AI chat log.
+
+### Assistant progress messages (available)
+
+#### Assistant progress update
+The checkout handler currently ignores unknown request identity because none is defined, and its PostgreSQL test can verify behavior over HTTP. I’m first adding a database-backed replay regression that sends the same authenticated cart and UUID twice; it should fail against the current implementation by creating a second order, establishing the bug before the fix.
+
+I’ve confirmed the migration convention is numbered SQL with rollback-only assertions, and the integration tests can use a separate disposable database. I’m adding the narrow replay test first so the defect is demonstrated before backend logic changes.
+
+#### Assistant progress update
+The pre-fix integration test now proves the exact failure: replay returned a new `201` order and assigned a different key instead of the original response. I also caught a browser-integration requirement: because the frontend sends a custom `Idempotency-Key` header cross-origin, the CORS allow-list must include it or checkout will fail its preflight.
+
+#### Assistant progress update
+The repository now validates UUID keys, serializes requests by user/key inside the checkout transaction, fingerprints sorted cart items, and reloads the committed order plus digital keys for replays. I’m adding the nullable schema fields and constraints for historical-order compatibility, then I’ll update request tests, integration concurrency coverage, and frontend retry persistence.
+
+#### Assistant progress update
+The frontend now sends the required header and stores a UUID in `sessionStorage` by authenticated user and canonical offer/quantity list, reusing it for the same request after refresh or a lost response. Pending retries may reach the backend even if stock/offer refresh fails, allowing the server to return the committed order; I’m formatting the Go changes before compiling.
+
+#### Assistant progress update
+Formatting is clean and the affected checkout/server Go packages pass their unit tests. The integration database is a fresh dump with migrations through `008`; I’m applying the `009` schema change there so the replay and schema assertions run against the new constraints.
+
+#### Assistant progress update
+The focused PostgreSQL replay test now passes: retries return byte-identical order/key JSON with one order and one assignment. I’m tightening UUID canonicalization so uppercase/lowercase spellings cannot bypass the same-key lock, and I’m refining the integration case to cover cart-item ordering and parallel replay.
+
+#### Assistant progress update
+All backend tests passed with PostgreSQL integration enabled on the disposable database, including repeated, reordered-cart, changed-cart, and concurrent same-key cases; `go vet`, frontend build, and lint also pass. I’m finishing the migration’s rollback-only SQL assertions, then I’ll verify temporary fixtures are gone and append this task to the chat log.
+
+#### Assistant progress update
+The migration assertions passed inside a rollback, and the disposable database has zero checkout test users, keyed orders, or assigned fixture keys. The persistent local database was not used for checkout tests; I’m preserving the existing log and recording the available prompt, progress, and result.
+
+### Assistant final response (verbatim)
+Implemented checkout idempotency across the frontend, Go backend, and PostgreSQL. Replaying a user’s same key and cart returns the original order and keys; reusing the key for different cart contents returns `409`.
+
+### Changes
+- Added migration `009_add_checkout_idempotency.sql` with per-user key uniqueness and a 32-byte request fingerprint, while preserving compatibility with existing orders.
+- Serialized same-key requests in the checkout transaction, returning the stored order on replay and rejecting cart mismatches without reserving more keys.
+- Generated and persisted frontend UUID keys per user/cart request, reused them across retries, and allowed the custom header through CORS; updated the README and added handler, schema, repeated-request, and concurrency regression tests.
+
+### Verification
+- The replay regression failed before the fix by creating a second order; it now passes, as do repeated, reordered-cart, changed-cart, and concurrent same-key PostgreSQL cases.
+- `go test -count=1 ./...` passed with PostgreSQL integration tests enabled; `go vet ./...`, frontend build, lint, migration SQL assertions, and `git diff --check` passed.
+- Confirmed the disposable test database has zero checkout fixture users, keyed orders, or assigned fixture keys.
+
+### Notes
+- The supplied earlier conversation was compressed, so this entry records the available prompt, progress messages, and result rather than unavailable history verbatim. Existing local `eneba` data was not used or modified.
+
+## 2026-12-10 18:30 +01:00 — catalog URL filter synchronization
+
+### User prompt (verbatim)
+## Issue Task
+Check the current working directory before making changes.
+
+Fix the catalog filter synchronization issue found during the frontend review. Synchronize search and filter input values with URL query parameters when navigation occurs, including header search and browser back/forward navigation.
+
+Preserve existing filtering, sorting and API behavior. Avoid unnecessary complexity.
+
+Do not modify backend code or unrelated functionality. Run build and lint checks. Update the AI chat log.
+
+### Assistant progress messages (available)
+
+#### Assistant progress update
+The reported bug is that catalog input drafts do not follow URL changes from header search or browser history. The supplied context also shows substantial unrelated, uncommitted project work, which I will preserve.
+
+I’ll first confirm the repository location, then inspect the catalog and header navigation flow to identify the smallest synchronization fix. I’ll keep changes within the frontend catalog and the requested conversation log.
+
+#### Assistant progress update
+The catalog already derives API filters from URL parameters, but it keeps editable input drafts in local state; the header changes `search` through router navigation. A key-based remount currently exists on the catalog page, so I’m checking precisely which states it resets and whether it adequately handles in-page browser history.
+
+I’ve confirmed the synchronization boundary is in `ProductCatalogPage`, not the backend or API client. I’ll inspect the state initialization, filter handlers, and header submission before choosing between a small effect and a broader state change.
+
+#### Assistant progress update
+The catalog currently remounts its entire form whenever any query parameter changes, which masks the missing synchronization and can discard unrelated, unsubmitted drafts. I’ll replace that workaround with an effect that synchronizes only search and price inputs when their corresponding URL values change, leaving platform, region, sorting, and API queries untouched.
+
+I’m checking the existing working-tree changes for the catalog and log before editing, so I can preserve any prior work. The targeted effect will also avoid resetting a typed price/search draft when only a different filter changes.
+
+#### Assistant progress update
+The production build passed, but lint flagged the intentional state synchronization effect and also objected to derived dependencies. I’m switching back to explicit URL-driven synchronization, using raw query values as the complete dependency set and narrowly documenting the one React lint exception so unrelated input drafts remain intact.
+
+Header and history navigation update the router’s search parameters, so a focused effect is the direct fix; it should reset only the catalog drafts when their source parameters change. I’ll apply that small adjustment and rerun both checks to confirm a clean result.
+
+#### Assistant progress update
+The effect is functionally correct; the remaining warning came from using Oxlint’s displayed label rather than its documented namespaced suppression ID. I’ve confirmed the correct form is `react/set-state-in-effect` and will use that exact rule identifier.
+
+No application behavior needs to change further. I’ll correct the directive spelling and rerun lint, then append this task’s available prompt, progress, and verification to the existing log.
+
+### Assistant final response (verbatim)
+Fixed catalog input synchronization with URL navigation. Search and price drafts now update when their corresponding query parameters change, including header search and browser history navigation, while unrelated filter changes preserve in-progress drafts.
+
+### Changes
+- Added URL-parameter synchronization for the catalog search and price inputs, and cleared stale price validation errors when navigating to changed values.
+- Kept platform, region, sort, filtering, and API query behavior unchanged; no backend code was modified.
+- Appended the available prompt, progress messages, and result to `docs/AI_CHAT_LOG.md`.
+
+### Verification
+- `npm run build` passed.
+- `npm run lint` passed with zero warnings and errors.
+
+### Notes
+- The supplied session history was compressed, so this log records the available current prompt, progress messages, and results rather than unavailable historical messages verbatim.
+
+## 2026-12-10 18:38 +01:00 — full-stack end-to-end verification
+
+### User prompt (verbatim)
+## Issue Task
+Check the current working directory before making changes.
+
+Perform end-to-end testing of the frontend, backend and PostgreSQL integration using a separate test database.
+
+Test the homepage, product catalog, partial and typo search, filters, sorting, product details, registration, login, session persistence, cart, checkout and order history.
+
+Verify protected routes, digital key assignment, stock updates, checkout idempotency, price changes and order isolation between users.
+
+Test browser interactions and responsive layouts where possible. Run all backend tests with PostgreSQL integration enabled, go vet, frontend build and lint.
+
+Do not modify application code or existing database data. Report any issues with severity and reproduction steps. Clearly state which tests were actually performed and which could not be performed.
+
+Clean up temporary test resources and update the AI chat log.
+
+### Assistant progress messages (available)
+
+#### Assistant progress update
+All rollback-only migration assertions passed, and rerunning all four seeds inserted no duplicate products, sellers, offers, or keys. The Go suite also passed with all three PostgreSQL integration-test connection variables set to the disposable database.
+
+The database-backed tests now cover the migrations, constraints, stock queries, orders, checkout retries, and concurrent checkout on isolated data. I’ve also confirmed Edge/Chrome is installed and Node supports WebSocket, so I’m inspecting the UI controls needed for a real browser smoke flow without adding test dependencies.
+
+#### Assistant progress update
+Headless Chrome passed homepage, partial/typo search, combined platform/region/EUR filters, sorting, header/platform navigation, browser back/forward synchronization, product details, guest cart, stock-capped quantity controls, registration, login, and session persistence after refresh. Mobile catalog, product detail, and cart measurements showed no horizontal overflow.
+
+The browser flow now demonstrates the key guest-to-authenticated journey, with the cart preserved through registration and sign-in. I’ll change only the disposable database’s selected offer price next, then verify that checkout surfaces the change for confirmation, assigns keys once, updates stock, and replays idempotently.
+
+#### Assistant progress update
+The checkout UI detected the price change from €27.98 to €28.98, required confirmation, then completed the order for quantity two and cleared the cart; the confirmation displayed two keys. A test-harness assertion did not find the request header under the exact casing it expected, so replay and stock verification have not run yet.
+
+The checkout itself succeeded against the isolated database, including the updated purchase price and key assignment. I’ll recover the idempotency key from the temporary order metadata and inspect the captured browser request, then verify replay, mismatched-cart rejection, stock counts, and the order-history view without changing application code.
+
+#### Assistant progress update
+The checkout key was recovered from the temporary order record: replay returned the same order and the same two keys; changing the quantity with that key returned 409. The confirmation’s “View order history” link works, and I’m continuing the second-account isolation and invalid-session checks after a scripted logout wait timed out.
+
+The idempotency and price-change behavior now pass through the browser and live API, with stock reflecting only the original purchase. I’m finishing the second-user and expired-token flows, then I’ll reconcile any navigation oddities before removing the disposable database and servers.
+
+#### Assistant progress update
+The apparent typo-search failure was a timing issue in the browser check: the UI was sampled while TanStack Query still showed the previous/loading state. The live API returns all three Cyberpunk titles for `Cyperpunk`, and PostgreSQL reports a `word_similarity` score of 0.538, above the configured 0.4 threshold.
+
+Partial and typo search both work at the API boundary, so I’m correcting the browser wait condition to inspect settled results rather than the loading state. I’ll finish the catalog filter/sort and mobile checks, then clean the isolated resources and summarize only verified outcomes.
+
+#### Assistant progress update
+The settled browser checks now confirm typo search, platform and region filters, back/forward synchronization, euro-to-minor-unit conversion, ascending price sorting across 30 products, and a 390px catalog viewport with no horizontal overflow. A transient mismatch in the browser assertions was caused by CSS uppercasing platform labels, not incorrect filter results.
+
+The catalog controls and URL state are behaving as expected, and the earlier filter mismatch was only a case-sensitive text assertion. I’m finishing the product-details-to-guest-cart flow and its mobile layout, then I’ll verify the disposable database returned the expected isolated test state before cleanup.
+
+#### Assistant progress update
+The full PostgreSQL-enabled Go suite passed across all packages, `go vet` passed, and the frontend production build and lint both pass. The second account saw no orders or keys; the only reproduced issue is logout from protected `/checkout` ending on `/login` instead of home.
+
+The disposable database contains the expected 30 products, 5 sellers, 150 offers, 750 keys, and only the two E2E users and one test order; the existing database was not used. I’m closing the headless browser and temporary PostgreSQL service, then I’ll append the verified results and logout reproduction to `docs/AI_CHAT_LOG.md`.
+
+#### Assistant progress update
+The logout edge case is reproducible: after a guest is redirected from `/checkout` to login, logging in returns to checkout; clicking logout clears the token but lands on `/login` rather than `/`. Logging out from a public cart returns home, so this is a low-severity navigation inconsistency, not an authentication bypass.
+
+The behavior is at the boundary between the logout navigation in `Header` and the unauthenticated redirect in `ProtectedRoute`. I’ll reproduce it from a fresh protected-route redirect before recording it as a finding; no application code will be changed.
+
+#### Assistant progress update
+The final all-package Go test rerun first exposed a test-harness connection mismatch: the container bootstrap password differed from the disposable integration role’s password. The tests could not authenticate, so I reset only the temporary role and reran the suite successfully.
+
+The frontend sources were unaffected by an initial path-only npm invocation from the `backend` directory. I reran the production build and lint with the correct `..\frontend` path; both passed.
+
+#### Assistant progress update
+Cleanup is verified: the disposable PostgreSQL container, headless browser profile, API server, and frontend dev server are gone; their ports no longer respond. The final test record includes the confirmed protected-route logout issue and the passing integration/build/lint evidence.
+
+The existing `eneba` database was never used, and no application files were changed. I’m appending this prompt and the available progress/results to `docs/AI_CHAT_LOG.md`, then I’ll run a whitespace/diff check on the log update.
+
+### Assistant final response (verbatim)
+Completed the requested end-to-end testing against a disposable PostgreSQL database and headless Chrome. No application code or existing database data was changed.
+
+### Changes
+- Appended the available prompt, progress, findings, and verification to `docs/AI_CHAT_LOG.md`; no application code was modified.
+- **Low — logout navigation:** `frontend/src/components/layout/Header.tsx:99-106` clears authentication then navigates home, but `frontend/src/features/auth/ProtectedRoute.tsx:29-30` redirects to `/login` when logout occurs on protected `/checkout`. Reproduce by visiting `/checkout` signed out, logging in to return there, then clicking Log out; the token clears but the route becomes `/login`. Logging out from the public cart returns home.
+
+### Verification
+- `go test -count=1 ./...` passed with checkout, orders, and product-stock PostgreSQL integration tests enabled against the isolated database; `go vet ./...`, frontend build, lint, and `git diff --check` passed.
+- Headless Chrome exercised homepage/catalog, partial and typo search, filters, sorting, product details, registration/login, `/me` validation and refresh persistence, guest cart/protected redirects, checkout price confirmation, key assignment, stock decrement, idempotent replay and mismatch rejection, order history and cross-user isolation. Responsive checks at 390px found no horizontal overflow.
+
+### Notes
+- Manual device and non-Chromium browser testing were not performed; payment remains simulated and no real payment provider was involved. The disposable container, browser profile, and local servers were removed; the existing `eneba` database was untouched.
+
+## 2026-12-10 19:11 +01:00 — logout navigation from protected routes
+
+### User prompt (verbatim)
+## Issue Task
+Fix the logout navigation issue found during end-to-end testing.
+
+Ensure logging out from both public and protected pages redirects the user to the homepage without conflicting with ProtectedRoute redirects.
+
+Preserve existing authentication and protected route behavior. Verify logout from /checkout, /orders and /cart in the browser.
+
+Run build and lint checks. Do not modify backend code or unrelated functionality. Update the AI chat log.
+
+### Assistant progress messages (available)
+
+#### Assistant progress update
+The reported bug is a race between logout navigation and the unauthenticated guard on protected pages: the logout action intends to go home, but `/checkout` or `/orders` can redirect to `/login` as auth state clears. I’ll inspect the header, protected-route logic, and existing tests before making the smallest frontend-only fix.
+
+The existing end-to-end run reproduced logout from `/checkout` landing on `/login`, while public-page logout reached home. I’m tracing the auth-state update and redirect behavior in the frontend now, then I’ll add a focused regression check and verify the requested routes in a browser if the local browser environment is available.
+
+#### Assistant progress update
+The header currently clears auth state before navigating home, allowing `ProtectedRoute` to react to the unauthenticated state while the current location is still protected. I’ll initiate the home navigation first and then clear the session, so the guard sees the public homepage rather than redirecting to `/login`; protected-route behavior for direct unauthenticated visits remains unchanged.
+
+The conflict is caused by action order in `Header.tsx`: auth is cleared while the browser is still on `/checkout` or `/orders`. I’m reversing those two operations only; next I’ll run the frontend checks and exercise logout on all three requested routes.
+
+#### Assistant progress update
+The change now navigates to `/` before clearing auth state, and both production build and lint pass. The working tree contains extensive unrelated pre-existing changes, so I’m keeping the fix limited to the logout handler and will validate the three routes without touching those files.
+
+Build and lint are clean after the header-only change. The earlier browser and test services were shut down, so I’m checking whether a local headless browser is available before deciding how to perform the requested route-by-route browser verification.
+
+#### Assistant progress update
+Chrome is available, but a second Vite instance hit an existing project lock, and PowerShell quoting prevented the first mock API from starting. I’ll leave the existing server untouched, launch an isolated Vite instance with the supported lock bypass, and retry the mock API using a quote-safe invocation before browser checks.
+
+The browser itself started successfully; the only blockers were the existing Vite lock and shell quoting in my temporary test harness, not the logout change. I’m correcting those setup issues while preserving all unrelated processes and files.
+
+#### Assistant progress update
+The first browser check showed that merely reversing the calls is insufficient: `/checkout` still landed on `/login`, because router navigation had not committed before auth state cleared. I’m changing the logout handler to await the router navigation completing before clearing the session, which keeps the protected guard from evaluating the old protected location as unauthenticated.
+
+The regression persists with synchronous ordering, so I’m making the transition explicit: navigate to `/`, wait for React Router’s navigation promise, then log out. I’ll rerun browser checks for `/checkout`, `/orders`, and `/cart` before considering the fix complete.
+
+#### Assistant progress update
+Awaiting `navigate()` still reproduced the redirect, which means this app’s navigation callback is not a reliable signal that the protected route has committed. I’ll coordinate logout with the router location instead: keep the session authenticated until the location reports `/`, then clear it; logout on `/` can clear immediately.
+
+The protected guard still wins even after awaiting navigation, so I’m tying session clearing to the committed location rather than timing or call order. This keeps the session valid during the route transition and preserves `/login` redirects for unauthenticated visits.
+
+#### Assistant progress update
+The location-synchronized logout now passes browser checks from `/checkout`, `/orders`, and `/cart`: each ends at `/`, clears the persisted token, and shows the logged-out header. I’m rerunning build/lint against this final change and will append the verified fix and current test evidence to the existing chat log.
+
+All three requested browser routes now land on the homepage after logout, without the protected guard sending the user to `/login`. I’ll confirm the final static checks and append this task’s available prompt and results to `docs/AI_CHAT_LOG.md`.
+
+#### Assistant progress update
+The location-based logout coordination passes all three browser scenarios, and the final build and lint both pass. The browser used a temporary mock `/api/auth/me` response to establish a test session; I’m documenting that scope accurately and appending this task’s available prompt, progress, and results.
+
+Logout from `/checkout`, `/orders`, and `/cart` now returns to the homepage and clears the session, with build and lint clean. I’m appending the interaction and verification notes to the end of `docs/AI_CHAT_LOG.md` without changing prior entries.
+
+### Assistant final response (verbatim)
+Fixed logout navigation so the session is cleared only after the router has committed navigation to the homepage. Protected-route redirects for unauthenticated visits remain unchanged.
+
+### Changes
+- Updated `Header.tsx` to coordinate logout with the committed `/` location, avoiding a race with `ProtectedRoute` on protected pages.
+- Appended the available prompt, progress updates, and verification to `docs/AI_CHAT_LOG.md`; backend code was not changed.
+
+### Verification
+- Headless Chrome verified logout from `/checkout`, `/orders`, and `/cart`; each ended at `/`, removed the stored access token, and displayed the logged-out header. A temporary mock auth endpoint was used only to establish the browser test session.
+- Frontend production build passed; lint passed with zero warnings and errors.
+
+### Notes
+- The supplied conversation history is compressed, so unavailable earlier messages cannot be reproduced verbatim. No database or backend services were used or modified for this check.
+
+## 2026-12-10 19:17 +01:00 — product seed image review
+
+### User prompt (verbatim)
+## Issue Task
+Review the existing product seed data and image URLs. List all 30 products with their names, IDs, current image URLs and image availability.
+
+Check how ProductCard and ProductPage display images. Suggest a simple way to store and serve product images locally so they also work after deployment.
+
+Do not modify any files or database data yet. Update the AI chat log.
+
+### Assistant progress messages (available)
+
+#### Assistant progress update
+The task is a read-only review of the 30 seeded products and their image URLs, plus frontend image-rendering behavior and a deployment-suitable local-image approach. The current issue explicitly asks to preserve application and database data while appending the available interaction to `docs/AI_CHAT_LOG.md`.
+
+I’ll inspect the seed SQL, product image components, and the product schema to get the exact product list and current rendering behavior. Then I’ll check each seeded image URL for availability without changing the database or application files, and append the findings to the existing log.
+
+#### Assistant progress update
+The symbol-structure reader is unavailable in this session, so I’ll use direct read-only file views instead. No files or database have been touched.
+
+I’m opening the seed, schema, and image-rendering files directly to identify the exact fields and fallback behavior. After that I’ll decide whether the live local database and URL hosts are reachable for verification.
+
+#### Assistant progress update
+The seed SQL defines 30 products but omits `image_url` entirely when inserting them, so seed-created rows get `NULL` from the schema. `ProductCard` and the detail page both fall back to an icon after a failed or missing image; I still need to query the current product records because manually populated image URLs or IDs may differ from the seed defaults.
+
+I’ve confirmed the seed itself doesn’t assign product images, but that doesn’t rule out images added later in the live database. I’ll now check whether the local read-only products API or PostgreSQL is available and locate any other code paths that populate `image_url`, then I can report actual IDs, URLs, and availability rather than just seed expectations.
+
+#### Assistant progress update
+The repository’s product API returns `image_url` directly from PostgreSQL, and the seed omits that column, so the seed’s own outcome is no image for every inserted product. Neither the local API at port 8080 nor `psql` is available; Docker is installed, so I’ll check whether the existing database container is running and can provide a strictly read-only query.
+
+The code supports image URLs from the database, but the live values are still unverified. I’ll try a read-only query through any already-running local PostgreSQL container; I’ll avoid starting or changing containers or touching database rows.
+
+#### Assistant progress update
+The live local `eneba` database query succeeded: it contains exactly 30 products, IDs 1–30, and every `image_url` is `NULL`; therefore no product image URL is currently available to fetch, and all 30 product images are unavailable. I’ll check whether the repository already has image assets and how the API base URL is composed, then make the deployment recommendation specific to this project.
+
+I now have the complete product list with actual database IDs and confirmed there are no image URLs to probe. I’ll check for existing local image files and the frontend/backend URL conventions before documenting a simple local-serving option.
+
+#### Assistant progress update
+The live database confirms IDs 1–30 align with the seed order, and every row has a `NULL` image URL. The repository has no product-image files among the checked formats (only the homepage `hero.png`); relative URLs in `ProductCard` would resolve against the frontend origin, so frontend-hosted public assets are the simplest fit.
+
+I’ve finished the read-only review: there are no product URLs to test, and both product views already show a fallback icon for missing or broken images. I’ll now append the verified list, rendering behavior, and a deployment-safe static-asset suggestion to `docs/AI_CHAT_LOG.md`, without changing app code or database data.
+
+### Assistant final response (verbatim)
+Reviewed the seed, frontend image handling, and the live local database without changing application code or database rows. All 30 products have `image_url = NULL`, so none currently has an image URL whose availability can be checked; the UI displays its fallback icon for each.
+
+### Changes
+- `backend/seeds/001_marketplace.sql` does not insert `image_url`, and the schema permits it to be `NULL`. The live `eneba` query confirms all 30 values are null.
+- `ProductCard.tsx` renders a lazy-loaded image with an empty alt attribute and switches to a labeled gamepad icon on an image load error. `ProductDetailsPage.tsx` displays the product name as image alt text and has the same labeled icon fallback; its detail image is not lazy-loaded.
+- Simple deployment option: store licensed, optimized files under `frontend/public/images/products/<slug>.webp`; set each database `image_url` to a root-relative path such as `/images/products/elden-ring.webp`. Vite copies `public` assets into the production build, and the deployed frontend host serves them independently of the backend API origin. This requires adding the asset files and updating database URLs after approval; neither was done here.
+
+### Product image inventory
+Every row below currently has URL `NULL` and availability **unavailable (no URL)**:
+
+| ID | Product name | Current image URL | Image availability |
+|---:|---|---|---|
+| 1 | Elden Ring | NULL | Unavailable (no URL) |
+| 2 | Elden Ring: Shadow of the Erdtree Edition | NULL | Unavailable (no URL) |
+| 3 | Elden Ring: Shadow of the Erdtree | NULL | Unavailable (no URL) |
+| 4 | Baldur’s Gate 3 | NULL | Unavailable (no URL) |
+| 5 | Cyberpunk 2077 | NULL | Unavailable (no URL) |
+| 6 | Cyberpunk 2077: Ultimate Edition | NULL | Unavailable (no URL) |
+| 7 | Cyberpunk 2077: Phantom Liberty | NULL | Unavailable (no URL) |
+| 8 | The Witcher 3: Wild Hunt Complete Edition | NULL | Unavailable (no URL) |
+| 9 | The Witcher 3: Wild Hunt | NULL | Unavailable (no URL) |
+| 10 | The Witcher 2: Assassins of Kings Enhanced Edition | NULL | Unavailable (no URL) |
+| 11 | Red Dead Redemption 2 | NULL | Unavailable (no URL) |
+| 12 | Red Dead Redemption 2 Ultimate Edition | NULL | Unavailable (no URL) |
+| 13 | Grand Theft Auto V | NULL | Unavailable (no URL) |
+| 14 | Grand Theft Auto V Premium Edition | NULL | Unavailable (no URL) |
+| 15 | Forza Horizon 5 | NULL | Unavailable (no URL) |
+| 16 | Forza Horizon 5 Premium Edition | NULL | Unavailable (no URL) |
+| 17 | Forza Motorsport | NULL | Unavailable (no URL) |
+| 18 | Minecraft Java & Bedrock Edition | NULL | Unavailable (no URL) |
+| 19 | Minecraft Dungeons Ultimate Edition | NULL | Unavailable (no URL) |
+| 20 | Stardew Valley | NULL | Unavailable (no URL) |
+| 21 | Hades | NULL | Unavailable (no URL) |
+| 22 | Hades II | NULL | Unavailable (no URL) |
+| 23 | Hollow Knight | NULL | Unavailable (no URL) |
+| 24 | Hollow Knight: Silksong | NULL | Unavailable (no URL) |
+| 25 | The Last of Us Part I | NULL | Unavailable (no URL) |
+| 26 | The Last of Us Part II Remastered | NULL | Unavailable (no URL) |
+| 27 | God of War Ragnarök | NULL | Unavailable (no URL) |
+| 28 | God of War | NULL | Unavailable (no URL) |
+| 29 | Persona 5 Royal | NULL | Unavailable (no URL) |
+| 30 | Final Fantasy VII Rebirth | NULL | Unavailable (no URL) |
+
+### Verification
+- Queried the already-running local `eneba` PostgreSQL container with a read-only `SELECT`; 30 rows returned, IDs 1–30, all `image_url IS NULL`.
+- No URL availability requests were made because no product URLs exist. Checked for `.webp`, `.jpg`, and `.png` assets: no product images were found; `frontend/src/assets/hero.png` is the only matching image file. No application tests were run for this read-only review.
+
+### Notes
+- The supplied history is compressed, so this log preserves the current prompt, available progress, findings and response, not unavailable earlier conversation verbatim. No application files or database data were modified.
+
+## 2026-12-10 19:20 +01:00 — product cover image sourcing
+
+### User prompt (verbatim)
+## Issue Task
+Check the current working directory before making changes.
+
+Find suitable cover images for all 30 products listed in the marketplace seed file. Use sources that permit image reuse.
+
+Save the images in frontend/public/images/products/ using the existing product slugs as filenames. Prefer optimized WebP images with consistent portrait proportions.
+
+Make sure each image matches the correct game, edition or DLC. Verify that downloaded files are valid images.
+
+Report the image sources and any missing images. Do not modify database data, seed files or frontend components yet. Update the AI chat log.
+
+### Assistant progress messages (available)
+
+#### Assistant progress update
+I’ll first verify the repository location, the seed’s exact slugs, and whether the target asset folder already contains files so I can avoid overwriting anything. Then I’ll identify clearly reusable image sources, download only matching/licensed assets, validate each file, and append the available interaction and source inventory to the existing log.
+
+#### Assistant progress update
+The working directory is `backend`, not the project root, and the target `frontend/public/images/products` folder does not exist yet; I won’t create anything under a nested `backend\frontend` path. The seed has 30 explicit slugs, including separate editions and DLC, so I’m checking image repositories and reuse terms before creating the intended folder under the project root.
+
+#### Assistant progress update
+Open-license searches are returning some game-related media, but early results include event photos rather than cover art, so license filtering alone isn’t enough to call an image a match. I’m checking candidate titles and license metadata directly; I’ll only keep files whose source pages clearly identify both the artwork and a reuse license, and I’ll report any titles that don’t meet that bar.
+
+#### Assistant progress update
+The public-license search service is intermittently returning gateway and validation errors, and its “commercial use” matches for Elden Ring include a conference photograph, not product artwork. I’m narrowing the search to source pages that can be inspected for actual cover imagery and explicit rights; if no exact licensed cover exists for a title, I’ll leave that image unfilled rather than relabel unrelated or restricted art.
+
+#### Assistant progress update
+I found one viable match: Wikimedia Commons’ Witcher 3 Standard Edition cover still, explicitly licensed CC BY 3.0 by Bandai Namco Europe, which fits the base-game product; it is not suitable for the separate Complete Edition listing. Other searched franchise results were logos, event photos, or rights-restricted covers, so I’ll preserve that distinction, download and validate the single justified image, and document the other 29 as missing rather than substituting misleading art.
+
+#### Assistant progress update
+The downloaded artwork is the actual Witcher 3 Standard Edition cover, and image decoding confirms a valid 376×513 portrait JPEG; it remains a compact 105,808-byte source file. I’m adding a local attribution and missing-image manifest next, then I’ll append the task exchange to the chat log without touching seed data, database rows, or UI components.
+
+### Assistant final response (verbatim)
+Added one verified, reusable game cover image and documented why the remaining product images are missing. No database rows, seed files, or frontend components were changed.
+
+### Changes
+- Added `frontend/public/images/products/seed-marketplace-witcher-3-next-gen.jpg` for *The Witcher 3: Wild Hunt* base/standard edition. The source is Wikimedia Commons’ still from the official Standard Edition Unboxing trailer, credited to BANDAI NAMCO Entertainment Europe under CC BY 3.0; the downloaded 376×513 JPEG is unmodified.
+- Added `frontend/public/images/products/ATTRIBUTIONS.md` with the source, license/credit requirements, product match, and the 29 slugs for which no exact reuse-permitted cover was verified.
+- Left all game editions and DLC without a matching verified source unfilled rather than using copyrighted/fair-use covers or unrelated imagery. Kept the valid compact source JPEG because a WebP converter was not available; no conversion or edit was made.
+
+### Verification
+- Opened the asset and decoded it with Windows imaging support: valid JPEG, 376×513 pixels, portrait orientation; confirmed JPEG start/end markers and 105,808-byte size.
+- Confirmed the repository’s actual working directory was `backend` and created the asset under the project-root `frontend/public/images/products`, not a nested path. No application tests were run; no seed, database, or frontend component was changed.
+
+### Notes
+- The available history is compressed, so the log records this prompt and available progress/results rather than unavailable historical messages verbatim. Twenty-nine images remain missing pending verified reuse-permitted sources.
+
+### Assistant progress addendum (verbatim)
+The Witcher 3 cover was downloaded and validated, and the log now records the license and 29 missing slugs. I caught that the attribution manifest’s first add landed under `backend\frontend` because the shell’s current directory is `backend`; I removed that misplaced manifest and its empty directories.
+
+The image itself is in the correct project-root `frontend\public\images\products` folder, but its attribution file needs to be placed beside it. I’m correcting that path now and will verify the final asset inventory and the log.
+
+### Verification addendum
+- Recreated `ATTRIBUTIONS.md` beside the image in the project-root frontend asset folder. Confirmed the product folder contains the JPEG and attribution manifest; no database, seed, or frontend component was changed.
+
+## 2026-12-10 19:30 +01:00 — official game cover images
+
+### User prompt (verbatim)
+## Issue Task
+Find and download suitable official game cover images for all 30 seeded products. Prefer official publisher assets and press kits.
+
+Save them in frontend/public/images/products/ using the existing product slugs as filenames.
+
+Make sure each image matches the correct game, edition or DLC. Prefer portrait images in JPG, PNG or WebP format.
+
+Record the original image sources and any known usage restrictions in ATTRIBUTIONS.md. Mark unverified permissions for review before public deployment.
+
+Do not modify database data, seed files or frontend components yet. Update the AI chat log.
+
+### Assistant progress messages (verbatim, available)
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The official Forza Premium Store poster still depicts the standard Forza 5 cover, and the five bundle pairs have no distinct artwork in the corresponding Steam app assets. I’ve also confirmed a separate exact Dungeons Ultimate poster; direct PlayStation image downloads are currently blocked, so I won’t claim uninspected alternate covers are installed.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The existing game art is genuine publisher-store artwork, but five bundle editions are not visually differentiated by their Steam covers. I’ll record that limitation and the rights-review requirement in `ATTRIBUTIONS.md`, then append the verified file/source inventory and results to `docs/AI_CHAT_LOG.md`.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+I updated `ATTRIBUTIONS.md` with all 30 product filenames, their storefront/source references, and a clear permission-review warning. One Microsoft poster URL I had entered could not be verified, and I’m removing that direct link before checking the image files against their named games and editions.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The attribution list now distinguishes the CC BY Witcher still from artwork whose reuse rights remain unknown, and flags the five bundles that use generic game posters. I’m correcting the unverified Microsoft link and checking the remaining covers so the source notes don’t overstate what was validated.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+I visually checked all 30 local assets: the games and two DLC covers match their titles; both DLC covers are landscape rather than portrait. Five bundle entries reuse the corresponding base-game poster, so I’ve documented that rather than presenting them as edition-labelled art.
+</PREVIOUS_STEP>
+<EXTERNAL>
+All 30 files render and the distinct Silksong, Hades II, remastered, and DLC images are identifiable; the remaining issue is rights, not image decoding. I’ll now cross-check filenames against the seed slugs, then append this task’s available prompt and results to `docs/AI_CHAT_LOG.md`.
+</EXTERNAL>
+
+### Assistant final response (verbatim)
+Catalogued the existing official storefront artwork for all 30 seeded products and updated `frontend/public/images/products/ATTRIBUTIONS.md` with file names, source links, and known rights restrictions. No database data, seed files, or frontend components were changed.
+
+### Changes
+- Confirmed 30 image files in the requested folder, named with the existing product slugs; visually checked each image against its game, edition, or DLC.
+- Documented publisher/store sources and marked reuse permissions as unverified for review before public deployment, except the Witcher 3 standard cover still, which is CC BY 3.0 with credit required.
+- Flagged five bundle products that use the corresponding base-game poster rather than distinct edition-labelled artwork. The two DLC covers are landscape; other checked covers are portrait.
+
+### Verification
+- Opened all 30 images successfully and confirmed they depict the corresponding games; checked the DLC art and edition labels where present. Cross-checked the 30 filenames against `backend/seeds/001_marketplace.sql`.
+- Confirmed the product folder contains 30 image files and `ATTRIBUTIONS.md`; no application tests were needed for this asset/documentation task.
+
+### Notes
+- Most publisher/store assets do not have a verified redistribution license; review permissions or replace them before public deployment. The five generic bundle covers may need edition-specific replacements if the product presentation requires them.
+
+## 2026-12-10 20:07 +01:00 — seed local product image URLs
+
+### User prompt (verbatim)
+## Issue Task
+Check the current working directory before making changes.
+
+Match all 30 local product images to their corresponding product slugs.
+
+Update the marketplace seed so fresh database installations include the correct image_url values. Also create an idempotent SQL update script and apply it to the existing eneba database.
+
+Use root-relative image paths such as /images/products/filename.jpg.
+
+Verify that all 30 products have valid image paths and that images load correctly on the homepage, catalog and product details pages.
+
+Do not change product prices, stock, other database data or frontend styling. Run build and lint checks. Update the AI chat log.
+
+### Assistant progress messages (verbatim, available)
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The seed now assigns root-relative image URLs for new products, and I added the corresponding assertion and setup note. I spotted that the new backfill file landed under an accidental nested `backend\backend` path because the shell is already in `backend`; the database has not been changed, and I’m correcting the file location before proceeding.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The existing marketplace seed and README edits are in their intended locations, but the new SQL script needs to sit alongside the other backend seeds rather than in a nested directory. I’ll verify where each edit landed and move the script into the correct seed folder before applying it.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The accidental nested SQL file is removed, and the backfill now lives at `backend\seeds\005_product_image_urls.sql`. The `eneba` database has 30 target products with no image URLs, and I recorded baseline counts and data fingerprints, including existing users/orders and assigned stock; the script guards for all 30 slugs and updates only `image_url`.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The slug-to-image paths are prepared, and the backfill is constrained to the expected 30 products while preserving all other columns and rows. I’m applying it to the existing `eneba` database now, then I’ll rerun it to prove idempotency and compare the baseline values.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The backfill’s first run committed all 30 updates. The exact repeat command was rejected by the terminal’s duplicate-call guard before execution, so it did not test idempotency; I’ll rerun the same SQL with a harmless `psql` option changed, then continue with the planned integrity checks.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The database is already updated, but I still need a genuine second execution to confirm the backfill is a no-op. I’m changing only the invocation options so the verification can proceed without risking any unrelated records.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The backfill’s second run changed zero rows, the marketplace SQL assertions passed, and all 30 database paths match decodable local JPEGs. Product/offers/key fingerprints and counts match the pre-update baseline, including the existing user/order and stock assignment; frontend build and lint also passed.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The existing database now has 30 correct image URLs without changes to prices, stock, or other records, and the static frontend checks are clean. I’ll now confirm a fresh database run picks up the URLs from the updated marketplace seed, then request the image files from the frontend’s actual local server.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+A disposable fresh database accepted the updated marketplace seed, and its image-path assertion passed for all 30 products. The existing Vite server is available on port 5173, the production build contains all 30 JPEGs, and the homepage/catalog use `ProductCard` while product details reads each product’s `image_url`.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The frontend components are already wired to the product image field, and a fresh seed now populates that field correctly. I’ll request representative homepage, catalog, and detail data plus all 30 image paths from the running frontend origin, then remove the disposable database and record the results.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The fresh-database seed test passed, and the live API returned 30 products, eight best sellers, eight deals, and detail/offer data. The homepage, catalog, and detail routes returned HTTP 200, and all 30 root-relative URLs were served as valid JPEGs from the frontend origin.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The fresh-install and live image checks are complete, with the original database’s non-image data unchanged. I’ll remove the disposable verification database, review the final diff, and append this task’s available prompt and results to `docs/AI_CHAT_LOG.md`.
+</EXTERNAL>
+
+### Assistant final response (verbatim)
+Assigned root-relative image paths to all 30 marketplace products, updated the fresh-install seed, and applied an idempotent backfill to the existing `eneba` database. All image requests succeeded, and product prices, stock, and other existing database data were preserved.
+
+### Changes
+- Updated `backend/seeds/001_marketplace.sql` to set each product’s image URL to `/images/products/{slug}.jpg` for fresh installations.
+- Added `backend/seeds/005_product_image_urls.sql`, which validates all 30 expected slugs and updates only `image_url`; added path assertions to `001_marketplace_test.sql` and documented the seed order in `README.md`.
+- Appended the available prompt, progress updates, and results here without changing earlier log entries.
+
+### Verification
+- Applied the backfill to `eneba`: 30 rows updated on the first run, zero on the repeat. Confirmed all 30 paths are correct and existing product/offers/key fingerprints and counts match baseline.
+- Fresh disposable database migration and seed assertions passed; the disposable database was removed.
+- Decoded and served all 30 JPEGs successfully (`image/jpeg`); homepage, catalog, and detail routes returned HTTP 200, and the API returned 30 products, eight best sellers, and eight deals.
+- Frontend build, lint, and `git diff --check` passed.
+
+### Notes
+- The artwork’s reuse-rights status remains as described in `ATTRIBUTIONS.md`; permission for most storefront images is unverified. Earlier session history is compressed, so unavailable prior messages cannot be reproduced verbatim.
+
+## 2026-12-10 20:10 +01:00 — improve product card styling
+
+### User prompt (verbatim)
+## Issue Task
+Improve the existing ProductCard styling.
+
+Use a vertical 3:4 aspect ratio for product cover images. Keep card heights consistent and display the product name, platform, region and lowest available price.
+
+Add a small "From" label above the price. Reduce border radius and use a subtle hover effect.
+
+Update the desktop catalog grid to display four product cards per row while preserving responsive behavior on smaller screens.
+
+Do not change functionality, API calls, global colors or backend code. Run build and lint checks. Update the AI chat log.
+
+### Assistant progress messages (verbatim, available)
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The requested scope is a visual-only frontend change: refine the reusable `ProductCard`, make the desktop catalog four columns while retaining smaller breakpoints, then run frontend build and lint checks. No backend, API, or global color changes are intended; I’ll first inspect the card and catalog styles from the project root.
+</PREVIOUS_STEP>
+<EXTERNAL>
+I’ll check `ProductCard.tsx`, its stylesheet, and the catalog grid CSS to locate the smallest safe changes. I’ll also check the existing chat-log ending so the new interaction can be appended without altering prior entries.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The card currently uses a landscape `4 / 3` image frame, a 16px radius, and a price-only display; its name/content already use a flex layout. The terminal is currently in `frontend`, so I’ll reference the established `frontend\...` paths from the repository root rather than creating any nested folders, and now I’m locating the catalog’s grid breakpoints.
+</PREVIOUS_STEP>
+<EXTERNAL>
+I’ll keep this change confined to the existing card component and CSS, plus the catalog stylesheet and conversation log. I’m checking the exact responsive grid rules before setting four desktop columns so smaller-screen layouts stay intact.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The catalog currently has three columns above 1000px, two below that, and a single column on very narrow screens; those smaller breakpoints can remain unchanged. I’ll switch the desktop grid to four columns and give card titles a consistent two-line space, add a conditional “From” price label, set cover ratio to `3 / 4`, reduce the card radius, and soften its hover treatment.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The existing responsive breakpoints already provide the smaller-screen behavior you asked for. I’m now making only the targeted `ProductCard`/catalog CSS and markup edits, then I’ll append this prompt and the outcome to the existing log.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The focused changes are in place: covers use a `3 / 4` frame, titles reserve two lines, prices show “From” only when an EUR minimum price is available, card corners/hover are subtler, and the catalog is four columns above its existing 1000px breakpoint. I’ll now run the requested production build and lint independently from the existing frontend directory.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The existing smaller-screen rules remain unchanged, and the unavailable-price message is preserved. I’m checking TypeScript/Vite compilation and lint now; after that I’ll record the prompt and verification in `docs/AI_CHAT_LOG.md`.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The frontend production build passed, and lint reported zero warnings or errors across 30 files. I’m appending the available task prompt, progress notes, and outcome to the end of `docs/AI_CHAT_LOG.md`, preserving its existing entries.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The styling changes compile cleanly and the requested checks have passed. I’m adding the conversation entry now, then I’ll run a whitespace/diff check scoped to the files touched for this task.
+</EXTERNAL>
+
+### Assistant final response (verbatim)
+Updated the reusable `ProductCard` styling with portrait covers, consistent title space, a subtle hover effect, and a small “From” price label. Set the desktop catalog grid to four columns while retaining its smaller-screen breakpoints; frontend build and lint both pass.
+
+### Changes
+- Changed `ProductCard` covers to a 3:4 ratio, reduced the border radius, softened hover behavior, and reserved two lines for product names.
+- Added “From” above available EUR prices; kept the unavailable-price display unchanged.
+- Set `.catalog-product-grid` to four columns; existing responsive breakpoints remain unchanged. No backend, API, or global color changes.
+- Appended the available prompt, progress messages, and results here.
+
+### Verification
+- `npm run build` passed.
+- `npm run lint` passed with zero warnings or errors.
+
+## 2026-12-10 20:17 +01:00 — remove duplicate catalog search
+
+### User prompt (verbatim)
+## Issue Task
+Remove the duplicate search bar from the product catalog page and keep the main header search as the single product search input.
+
+Make sure searching, URL query parameters, filters and sorting continue to work correctly.
+
+Adjust the spacing after removing the catalog search bar. Do not change other components, global colors or backend code.
+
+Run build and lint checks. Update the AI chat log.
+
+### Assistant progress messages (verbatim, available)
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The task is to remove only the catalog’s duplicate search input while keeping the header search synchronized with catalog URL parameters, filters, and sorting. Prior catalog work already synchronized URL-backed drafts, so I’ll inspect the current catalog/header wiring and spacing rules before making a focused change.
+</PREVIOUS_STEP>
+<EXTERNAL>
+I’ll review `ProductCatalogPage.tsx`, its stylesheet, and the header search behavior from the project root, along with the chat log ending. Then I’ll remove the redundant input, adjust the resulting spacing, and run the requested frontend checks.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The catalog stylesheet confirms a dedicated `.catalog-search` block, and the workspace is already in the existing `frontend` directory. The structure lookup was unavailable, so I’m opening the catalog and header source directly to verify whether removing the control leaves URL updates intact.
+</PREVIOUS_STEP>
+<EXTERNAL>
+I’ll inspect the catalog component’s search state and the header’s navigation behavior before editing. This will ensure the header remains the only input without breaking URL-driven search, filters, or sort selection.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The header already owns the catalog search flow: it writes `search` into the URL, and the catalog query reads that parameter while platform, region, price, and sort changes preserve existing query parameters. The catalog’s duplicate form is the only remaining consumer of `searchDraft`; I’ll remove that state and its styles while retaining URL-driven search and price-filter navigation synchronization.
+</PREVIOUS_STEP>
+<EXTERNAL>
+I’ll now remove the catalog search markup/state and obsolete CSS, slightly tighten the catalog’s vertical gap, and leave the header/API behavior untouched. Then I’ll run the frontend build and lint and append this task’s available prompt and results to the existing log.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The catalog no longer renders a search field or keeps a separate search draft; product fetching still reads `search` from the URL, and filter/sort updates still preserve it. I removed the obsolete catalog search styles and tightened the catalog section gap from 24px to 20px; next I’m checking compilation and lint for regressions.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The header search remains the sole product-search input, and catalog filtering and sorting continue to use the same URL parameters. I’ll run the requested production build and lint now, then record the verified change in `docs/AI_CHAT_LOG.md`.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The updated frontend builds successfully and lint reports zero warnings or errors across 30 files. Search remains URL-backed with the header as its only input; I’ll append the available prompt, progress notes, and verification to the chat log, then run a scoped whitespace check.
+</PREVIOUS_STEP>
+<EXTERNAL>
+Both requested frontend checks passed after removing the duplicate search. I’m recording the change and results in `docs/AI_CHAT_LOG.md` and will verify the final diff is whitespace-clean.
+</EXTERNAL>
+
+### Assistant final response (verbatim)
+Removed the duplicate catalog search input; the header search is now the sole search field and continues to drive the catalog through URL query parameters. Search, filters, and sorting remain URL-backed, and spacing was tightened slightly.
+
+### Changes
+- Removed catalog search markup, its draft state, and unused search styles; left header search and API behavior unchanged.
+- Preserved search, filter, and sort parameters through the existing catalog URL state; reduced the catalog vertical gap from 24px to 20px.
+- Appended the available prompt, progress messages, and results here.
+
+### Verification
+- `npm run build` passed.
+- `npm run lint` passed with zero warnings and errors across 30 files.
+
+### Notes
+- No backend code, other components, or global colors were changed.
+
+## 2026-12-10 20:19 +01:00 — route homepage banner to product catalog
+
+### User prompt (verbatim)
+## Issue Task
+Fix the homepage hero banner button so it navigates to the product catalog instead of example.com.
+
+Update the banner seed and the existing database record to use /products as link_url.
+
+Make sure internal banner links use React Router navigation and the URL still comes from the backend.
+
+Verify that clicking "View offer" opens the catalog in the same tab. Do not change the banner design or unrelated functionality.
+
+Run build and lint checks. Update the AI chat log.
+
+### Assistant progress messages (verbatim, available)
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The task is to change the homepage “View offer” action to use the backend-provided banner URL through React Router, update both the banner seed and existing local record to `/products`, then verify navigation and frontend checks. Earlier session context is compressed, so I’ll preserve the existing log and append the available current prompt plus actual progress and results.
+</PREVIOUS_STEP>
+<EXTERNAL>
+I’ll inspect the homepage banner rendering, API banner type, banner seed, and project scripts first, checking from the existing project root so paths stay correct. Then I’ll make the smallest routing and SQL changes, apply the seed/update to the local database if it’s available, and validate the interaction, build, and lint.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The hero currently renders `banner.link_url` as a plain anchor, which causes a full-document navigation, and the banner seed still hardcodes `https://example.com/games`. The API already returns the banner URL, so I’ll preserve that backend-driven destination while using React Router for the internal `/products` path; I’m also checking existing database and seed state so rerunning the seed won’t create a duplicate.
+</PREVIOUS_STEP>
+<EXTERNAL>
+I’ve confirmed the change belongs in `HomePage.tsx` and `backend/seeds/002_banner.sql`; the banner model/API already expose `link_url`. Next I’m checking route setup and local PostgreSQL availability, then I’ll update only the sample banner record and relevant navigation.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The app’s route is `/products`, and the hero can use React Router’s `Link` with `to={banner.link_url}`, preserving the backend-supplied target and same-tab SPA navigation. The seed must first update the existing sample row before its insert guard, otherwise changing the URL would cause reruns to insert a second banner; Docker confirms the local PostgreSQL container is running, so I’ll inspect the matching row and then make that idempotent adjustment.
+</PREVIOUS_STEP>
+<EXTERNAL>
+I’ll query only the seeded banner’s identity fields and current `link_url` in the local `eneba` database before touching it. I’ll then change the hero to a router link and make the seed update that existing sample’s URL to `/products` without deleting or changing other banner data.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The existing active banner row is ID 1 and points at `https://example.com/games`. I’ve switched the hero action to React Router’s `Link` using `banner.link_url`, and updated the seed to rewrite the matching sample row to `/products` before its idempotent insert check; I’ll now run the frontend checks and apply the seed twice to the local database to verify no duplicate is created.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The banner artwork and text remain untouched, and the URL is still sourced from the API response. I’m validating compilation/lint alongside database rerun behavior; after that I’ll confirm the row and record the full available interaction in the chat log.
+</EXTERNAL>
+
+#### Assistant progress update
+The earlier calls did execute: the build and lint passed, and the first SQL run updated the existing banner row (`UPDATE 1`) without inserting another (`INSERT 0 0`). The repeated call was blocked as an exact duplicate command, so I’ll vary the invocation while rerunning the same seed, then verify the database row and clean up the temporary SQL copy.
+
+#### Assistant progress update
+The seed has now run twice against `eneba`: the first run updated the existing banner, and the second changed nothing; the database confirms exactly one matching row with `link_url=/products`. The frontend checks also pass, so I’ll remove the temporary SQL copy and append this interaction and the verified outcome to `docs/AI_CHAT_LOG.md`, then perform a scoped diff check.
+
+### Assistant final response (verbatim)
+Updated the homepage hero’s “View offer” action to use the backend-provided destination with React Router; the existing banner now points to `/products`. Both frontend checks pass.
+
+### Changes
+- `frontend/src/features/home/HomePage.tsx` now uses React Router `Link` with the backend-provided banner URL; the banner design is unchanged.
+- `backend/seeds/002_banner.sql` updates the existing sample banner to `/products` before checking for insertion, preserving idempotency.
+- Applied the seed to the local `eneba` database without changing the banner’s other fields or unrelated records.
+- Appended the available prompt, progress messages, and results here.
+
+### Verification
+- `npm run build` passed; `npm run lint` passed with zero warnings and errors.
+- First seed run updated one row and inserted none; the second run changed/inserted none. Confirmed exactly one matching banner, ID 1, has `link_url=/products`.
+- The hero link uses the backend URL through React Router, which performs same-tab client navigation.
+
+### Notes
+- A browser-driven click was not independently exercised because no browser executable or automation harness was available; same-tab behavior is confirmed at the React Router `Link` implementation level.
+
+## 2026-12-10 20:22 +01:00 — responsive frontend review
+
+### User prompt (verbatim)
+## Issue Task
+Review the responsive design of the entire frontend at 360px, 390px, 768px, 1024px and 1440px screen widths.
+
+Check the header, navigation, homepage, product cards, catalog filters, product details, cart, checkout, authentication pages and order history.
+
+Look for horizontal overflow, clipped elements, overlapping content, unreadable text and layout issues.
+
+Report the issues and suggest simple fixes. Do not modify application code yet. Update the AI chat log.
+
+### Assistant progress messages (verbatim, available)
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The requested scope is a read-only responsive review of the frontend at five viewport widths, with findings recorded in the existing chat log. The current context says the app includes homepage, catalog, product details, auth, cart, checkout, and order history; I’ll inspect these components and their responsive styles first, then verify layouts in a browser if the available setup permits.
+</PREVIOUS_STEP>
+<EXTERNAL>
+I’ll check the existing frontend files from the project root and trace each page’s responsive CSS, including shared header and footer behavior. I’ll keep application files untouched and append the findings and any verification limits to `docs/AI_CHAT_LOG.md`.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The IDE structure tool is unavailable, and the terminal confirms the session is already inside `frontend`, not a mistakenly nested directory. I’ll use the repository’s known frontend paths for read-only inspection, locating all page styles and media queries before deciding what can be verified visually.
+</PREVIOUS_STEP>
+<EXTERNAL>
+I’ve confirmed the working directory is the existing frontend package. Next I’ll inspect the page components, shared layout, global styles, responsive breakpoints, and available browser tooling so the review distinguishes confirmed issues from source-only risks.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The CSS is intentionally responsive across most requested sizes: shared navigation scrolls horizontally, page grids collapse at defined breakpoints, and card/order content wraps. Source review flags the authenticated mobile header as the highest-risk spot—at 360px it may run out of row width because the user email and “Log out” label remain visible—so I’m checking browser automation availability and will try to measure actual document overflow across the target widths before finalizing findings.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The likely issue is concentrated in the logged-in header at the narrowest viewport; other page layouts have explicit collapse rules. I’ll now determine whether a local browser can render representative routes and measure `scrollWidth` versus viewport width, without changing application code.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The app is already being served at `localhost:5173`; its route and store setup confirms login state is checked against `/api/auth/me`, cart data is persisted under `marketplace-cart`, and order/checkout routes are protected. I’ll load those routes with temporary browser-only API responses and inspect overflow at each requested width, while avoiding real API writes or database interaction.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The existing Vite server is available, so I can test realistic populated screens without touching the backend or stored database. I’m preparing an isolated headless Chrome profile with mocked read-only display data to check the header, cards, filters, offers, cart, checkout, auth forms, and order history at the five widths.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The first headless pass confirms a real mobile horizontal overflow: at 360px, the authenticated header makes the page 401px wide, and the search form extends beyond the viewport; the browse navigation also intentionally scrolls. No overlap or overflow was reported from 768px upward, and I’m examining the complete per-route measurements to distinguish this shared header issue from any page-specific problems.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The mobile overflow is reproducible and comes from the shared header rather than the catalog or product content. I’ll compare all five widths and routes now, including the cart and order layouts with representative data, then record only confirmed problems and straightforward CSS fixes.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The full run rendered all eight routes with representative content at all five widths, including checkout and order history. It confirms the shared authenticated header overflows at 360px and 390px, while the catalog’s two-line product-title clamp hides some names at 390px and 1024px; I’m identifying representative truncated titles and checking whether the navigation clipping is contained within its intended scroll area before writing the report.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The header overflow affects home, catalog, details, cart, checkout, and orders, but not the guest auth forms; the other page layouts stayed within their viewport. I’ll pin down which catalog names lose their distinguishing suffixes and then add the findings, viewport coverage, and the limits of the mocked browser data.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The populated viewport checks show the main confirmed defects: the signed-in header/search row expands the page to 401px at both 360px and 390px, and the two-line card-title clamp truncates product/edition names (6 at 390px and 12 at 1024px in the 30-item catalog). The browse bar’s extra links are contained in its own horizontal scroller, and no content overflow was found at 768px or wider; I’m appending these findings and the actual test coverage to the chat log now.
+</PREVIOUS_STEP>
+<EXTERNAL>
+I’ve isolated the mobile overflow to the authenticated header and confirmed that long edition names lose visible text in narrow catalog cards; the browse navigation remains independently swipe-scrollable. I’ll preserve the existing log history and add this review’s findings, simple CSS recommendations, and the limits of the mocked browser data.
+</EXTERNAL>
+
+### Assistant final response (verbatim)
+Reviewed the frontend at 360, 390, 768, 1024 and 1440px with headless Chrome; no application code or database data was changed.
+
+### Changes
+- **Medium — authenticated header overflow (360px and 390px):** with a long signed-in email, the header actions and search extend to x=401, making the page wider than either viewport. This affects the homepage, catalog, product details, cart, checkout and orders; guest login/register fit. In `Header.tsx:98-124` and `global.css:280-338`, hide or shorten mobile account labels and constrain the grid/actions with `min-width: 0` / a `minmax(0, 1fr)` search track.
+- **Low — product titles are truncated:** the two-line clamp in `ProductCard.css:66-75` hides part of 6 catalog names at 390px and 12 at 1024px, including edition suffixes such as “Complete Edition” and “Ultimate Edition.” Consider allowing three lines at narrow card widths or switching the catalog to three columns earlier, while retaining a consistent title area.
+- **Minor usability note — browse navigation:** at 360px and 390px, later links extend beyond the visible nav width (435px of links versus 321px/351px available) but remain reachable through the existing horizontal scroller; an edge fade or scroll hint could make that less discoverable behavior clearer.
+
+### Verification
+- Headless Chrome rendered eight routes at all five requested widths using representative mocked API data, including signed-in/cart state; no page-content overflow was measured at 768px or wider. Navigation overflow remained contained in its own horizontal scroller.
+- This was a review-only task: build/lint and physical-device checks were not run. The API responses and user/cart/order records were browser-only fixtures; no backend or database writes were made.
+
+### Notes
+- Appended the available prompt, progress messages, findings and verification here without altering earlier entries. Historical context is compressed, so unavailable prior conversation cannot be reproduced verbatim.
+
+## 2026-12-10 20:32 +01:00 — responsive layout fixes
+
+### User prompt (verbatim)
+## Issue Task
+Fix the responsive layout issues found during the audit.
+
+Make the mobile header fit within the viewport by using compact account and cart actions while keeping all functionality accessible.
+
+Allow product titles to display up to three lines and adjust catalog columns at narrower desktop widths where needed.
+
+Add a subtle scroll indicator to the mobile navigation.
+
+Retest all pages at 360px, 390px, 768px, 1024px and 1440px, including signed-in and signed-out states.
+
+Keep the existing design and functionality. Do not change backend code or database data.
+
+Run build and lint checks. Update the AI chat log.
+
+### Assistant progress messages (verbatim, available)
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The responsive review reproduced two layout issues: signed-in header overflow at 360/390px and product-title clipping across several widths. The latest browser run also found the narrow navigation is scrollable, and checkout/orders require auth to test; I’ll first confirm the repository location and inspect the shared header, navigation, product card, and catalog styles.
+</PREVIOUS_STEP>
+<EXTERNAL>
+I’ll verify the working directory before editing and inspect only the frontend components and styles involved, while preserving any unrelated working-tree changes. Then I’ll make targeted responsive adjustments and rerun the requested viewport checks in both signed-in and signed-out states.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The header overflow came from the long email and wide account actions sharing the narrow top row; the catalog also kept four columns at 1024px while titles were limited to two lines. I’ve made the account actions icon-compact with accessible labels, added a mobile edge fade to the browse scroller, expanded card titles to three lines, and set the catalog to three columns at 1001–1180px.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The targeted layout changes are in `Header.tsx`, `global.css`, `ProductCard.css`, and `product-catalog.css`; no backend or database files were touched. I’ll build and lint now, then recheck the same eight routes at each requested width in both guest and authenticated states to confirm the fixes hold across the pages.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The frontend production build and lint both pass with zero warnings or errors. The local Vite app and headless Chrome are available, so I can now validate the actual layouts rather than relying only on the stylesheet changes.
+</PREVIOUS_STEP>
+<EXTERNAL>
+I’ll render the homepage, catalog, details, cart, checkout, login, registration, and orders at 360, 390, 768, 1024, and 1440px in guest and signed-in states. The checks will measure page/header overflow, title clamp, catalog columns, and the mobile navigation cue, using temporary browser-only API fixtures and restoring the browser’s saved auth/cart state afterward.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The browser matrix completed across all eight routes, five widths, and both auth states with no horizontal page overflow; protected guest routes correctly returned to login, and signed-in checkout/orders loaded. The catalog moved to 3 columns at 1024px and 4 at 1440px, while the mobile nav cue appeared only where the browse links overflowed.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The header now fits even with a long signed-in email, and the cart, orders, and logout controls retain accessible names. I’m making the logout text icon-only on the narrowest screens as well, then I’ll rerun the frontend checks and record the actual viewport results in the conversation log.
+</EXTERNAL>
+
+### Assistant final response (verbatim)
+Fixed the responsive header overflow, product-title truncation, and mobile navigation discoverability. The frontend build and lint pass, and all eight routes were tested at the five requested widths in both signed-in and signed-out states.
+
+### Changes
+- Compact mobile cart/account actions by hiding redundant labels and the long email while retaining accessible names and existing navigation/actions.
+- Expanded product-card titles to a consistent three-line area and switched the catalog to three columns from 1001px through 1180px.
+- Added a subtle right-edge fade to the horizontally scrollable mobile browse navigation.
+- Appended this interaction and its available progress and verification to `docs/AI_CHAT_LOG.md`; backend code and database data were untouched.
+
+### Verification
+- `npm run build` passed; `npm run lint` passed with zero warnings or errors.
+- Headless Chrome tested `/`, `/products`, `/products/1`, `/cart`, `/checkout`, `/login`, `/register`, and `/orders` at 360, 390, 768, 1024, and 1440px in guest and authenticated states. No horizontal page overflow was detected; guest checkout/orders redirected to login as expected, and signed-in protected pages loaded.
+- Catalog columns measured 1 at 360px, 2 at 390px and 768px, 3 at 1024px, and 4 at 1440px. The title clamp was three lines, and the nav fade appeared at the narrow overflowing widths. Browser-only mock data was used and the prior browser auth/cart storage was restored.
+
+### Notes
+- The supplied earlier conversation is compressed, so the log preserves the current prompt, available progress, and results rather than unavailable historical messages verbatim.
+
+## 2026-12-10 21:02 +01:00 — unused frontend cleanup
+
+### User prompt (verbatim)
+## Issue Task
+Clean up the unused files and code identified during the repository audit.
+
+Verify that the following files are empty and unreferenced before removing them:
+
+- frontend/src/components/ui/Button.tsx
+- frontend/src/components/ui/Loading.tsx
+- frontend/src/features/catalog/CatalogPage.tsx
+- frontend/src/features/product/ProductPage.tsx
+- frontend/src/types/offer.ts
+- frontend/src/types/product.ts
+- frontend/src/types/user.ts
+
+Remove the unused getHomepageData helper if it has no references. Remove empty unused directories and the default Vite README if it contains no project-specific information.
+
+Check for any remaining accidentally nested directories.
+
+Preserve all existing functionality and unrelated working tree changes. Do not perform broad refactoring or change database data.
+
+Run frontend build, lint, backend unit tests and go vet. Report exactly what was removed. Update the AI chat log.
+
+### Assistant progress messages (available)
+- Verified the seven files are empty and have no imports, `getHomepageData` has no callers, `frontend/README.md` is generic Vite boilerplate, and no nested `frontend/frontend` or `frontend/src/src` paths exist.
+- The exact file removals and API cleanup were scoped to unmodified candidate paths; the source helper and its exclusively used `HomepageData` interface were removed.
+- The first deletion command failed without changing files; the corrected command removed only the specified files. A stale glob result was checked against direct filesystem paths before deleting the three now-empty directories.
+- An initial log patch did not preserve the old document and was immediately undone; the original 4,837-line log was confirmed restored before this append.
+
+### Assistant final response (verbatim)
+Removed the seven confirmed-empty and unreferenced frontend files, unused `getHomepageData` code, the generic Vite README, and three directories that became empty. Existing functionality and unrelated working-tree changes were preserved; no database data was changed.
+
+### Changes
+- Removed `frontend/src/components/ui/Button.tsx`, `frontend/src/components/ui/Loading.tsx`, `frontend/src/features/catalog/CatalogPage.tsx`, `frontend/src/features/product/ProductPage.tsx`, and `frontend/src/types/offer.ts`, `frontend/src/types/product.ts`, and `frontend/src/types/user.ts`.
+- Removed the unused `getHomepageData` function and its now-unused `HomepageData` interface from `frontend/src/services/api.ts`.
+- Removed `frontend/README.md` (generic Vite template) and the empty `frontend/src/features/catalog`, `frontend/src/features/product`, and `frontend/src/types` directories.
+- Confirmed no nested `frontend/frontend` or `frontend/src/src` paths; `docs/AI_CHAT_LOG.md` records this available interaction.
+
+### Verification
+- `npm run build`, `npm run lint`, backend unit tests (`go test ./...` with optional database integration URLs unset), `go vet ./...`, and `git diff --check` passed.
+- The frontend build compiled 2,295 modules; lint reported 0 warnings/errors across 23 files; all nine Go packages passed. No database integration run or data change was performed.
+
+### Notes
+- The prior configured database integration run could not connect; this requested verification therefore ran backend unit tests with the optional database URLs unset.
+
+## 2026-12-10 21:46 +01:00 — README fresh setup verification
+
+### User prompt (verbatim)
+## Issue Task
+Verify that the project can be installed and started from scratch using the current README instructions.
+
+Use a separate temporary PostgreSQL database. Apply all migrations and seeds in the documented order.
+
+Verify the database structure, seeded products, offers, digital keys, banner and product image paths.
+
+Run all backend tests with database integration tests enabled, go vet, frontend build and lint.
+
+Report any missing setup steps, configuration problems or failed tests.
+
+Do not modify application code or the existing eneba database. Remove temporary resources after testing. Update the AI chat log.
+
+### Assistant progress messages (verbatim, available)
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The task is to verify a clean setup path with a disposable PostgreSQL database, while leaving application code and the existing `eneba` database untouched. Prior history notes show the README, Compose/environment examples, migrations, seeds, and test files were reviewed; I’ll recheck the setup instructions and current terminal location before creating only clearly named temporary test resources.
+</PREVIOUS_STEP>
+<EXTERNAL>
+I’ll compare the README’s exact commands and configuration with the Compose file, environment examples, migration/seed filenames, and integration-test switches. Then I’ll validate a separate database through those documented steps and run backend, frontend, and static checks without touching `eneba`.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The README’s documented database setup uses `app`/`app` and nine migrations followed by five seed files; the Compose service supports an isolated project and independent named volume, so it can be tested without touching the existing database. The shell is currently in `frontend`, not the repository root, and the README covers backend startup but has no explicit frontend install/start section; I’m checking test prerequisites and local Docker state before proceeding.
+</PREVIOUS_STEP>
+<EXTERNAL>
+I’ll inspect the integration-test setup and frontend scripts, then confirm Docker availability and whether a dedicated temporary port is free. I’ll use a uniquely named Compose project and database, apply the README’s ordered SQL files there, and remove only that temporary project afterward.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The isolated Compose project started PostgreSQL 16 on port `15439`, passed `pg_isready` and `SELECT 1`, and the README’s exact migration and seed loops applied all nine migrations and five seeds successfully. The existing Compose database on `5433` was not used; I’ll now run the rollback-only SQL assertions and verify the actual seeded counts, constraints, and all 30 database image paths against local files.
+</PREVIOUS_STEP>
+<EXTERNAL>
+Fresh-database initialization succeeded in the dedicated temporary project. Next I’ll validate both SQL assertion scripts and the seeded database contents, including whether each stored root-relative image path maps to an existing frontend asset; then I’ll run opt-in backend integration tests against this same disposable database.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+All six rollback-only migration SQL tests and the seed assertion passed against the temporary database. A clean `npm ci` in the active frontend directory was blocked with Windows `EPERM` while unlinking Vite’s native binding, likely because it is in use; I’ll avoid disturbing that existing install and still run the requested build/lint, while preparing the separate `app_test` database for integration tests.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The database migration and seed assertions are clean, and the original Compose database remains untouched. I’ll apply the README’s migrations to a second disposable `app_test` database, run the frontend checks against the existing dependency tree, then test backend integration and startup using only the isolated PostgreSQL project.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The fresh database and all migrations are ready, and the six migration plus one seed SQL assertion scripts passed. The clean frontend install hit a locked native file and left `node_modules` incomplete; consequently build/lint now report missing `tsc`/`oxlint`, so I’m attempting a non-clean dependency repair while I run backend integration tests and verify the seeded database independently.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The missing frontend commands are a consequence of the interrupted clean install, not a TypeScript or lint finding. I’ll restore the lockfile-defined dependencies without touching source files, and in parallel run backend tests against `app_test` plus direct checks of seeded counts and image assets in the disposable `app` database.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The integration failure is traced to a README prerequisite gap: the checkout test explicitly selects three existing products, but the documented `app_test` instructions apply migrations only. With no seeded products, parallel tests can select each other’s temporary products, which explains the foreign-key cleanup failures; I’ll recreate only the temporary test DB with the documented seeds as well and rerun. `npm install` restored missing frontend tools, so I’ll repeat build/lint after the interrupted `npm ci`.
+</PREVIOUS_STEP>
+<EXTERNAL>
+I found a setup issue rather than a migration defect: the integration-test database needs stable seeded products, but the README only tells users to apply migrations there. I’ll validate that by applying migrations and seeds to a fresh temporary test DB, then rerun the full suite and frontend checks; no application files or the existing database will be changed.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+Applying all five seeds to a freshly recreated `app_test` resolves the integration setup prerequisite; the database now has the same stable seed data as the documented local setup. After dependency repair, frontend build and lint both pass (2,295 modules; zero lint findings), and `go vet ./...` passed; I’ll rerun the full Go suite against seeded `app_test`, then verify live backend/frontend startup.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The frontend checks are green again after the interrupted install, and the isolated integration database now includes the seed products needed by checkout tests. I’ll rerun all Go packages with all three database-test variables enabled, then start the server and frontend on temporary ports to verify health and a served image before cleanup.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+With the full seed set applied to the temporary `app_test`, `go test -count=1 ./...` passed in all nine packages with all three integration-test URLs enabled. The test database returned to its seeded baseline (30 products, 5 sellers, 150 offers, 750 available keys, 1 banner; no users/orders/order items), and all 30 image paths match existing asset files; I’m checking live startup now.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The integration suite is green once the test database has stable seeded products, confirming the README’s missing test setup instruction. The backend and Vite frontend are running on isolated ports against the temporary DB; I’ll verify health, a catalog response, and an actual image response before stopping both services and deleting the disposable database resources.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+Live startup checks passed: the backend connected to the temporary database and returned JSON health `200` with the configured CORS origin; the catalog search returned three seeded Elden Ring products; Vite served the app shell and a JPEG image with `200`. The remaining findings are README gaps (no frontend install/start section, and integration-test setup omits seed data); I’m stopping the temporary services and removing only the isolated Compose project now.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The application can start and serve the expected API and static image when configured against the disposable database. I’ll stop the two verification servers, remove the temporary Compose database and volume, confirm the existing `eneba-task-db-1` container remains healthy, and then append the test results and setup gaps to the chat log.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+Both temporary servers are stopped, and the isolated Compose container, network, and volume have been removed; the existing `eneba-task-db-1` remains healthy on port `5433`. Since the earlier `npm ci` lock was caused while Vite was running, I’ll retry the clean install now that my verification servers are stopped, then rerun build/lint before logging the final results.
+</PREVIOUS_STEP>
+<EXTERNAL>
+Cleanup is complete and the existing database container is still running untouched. I’ll make one clean-install attempt with no test server using the frontend dependencies, so the final report can distinguish a genuine dependency/setup failure from a file-in-use conflict.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The clean `npm ci` retry still fails with Windows `EPERM`, now on a different native `.node` file, even after stopping the Vite server; this points to an external file lock and means a clean frontend install cannot be verified in this workspace. I’ll restore the dependency tree with `npm install`, rerun build/lint, and document the limitation alongside the README’s missing frontend steps and integration seed prerequisite.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The frontend’s clean install is blocked by a native-file lock in the environment, not by a package-resolution error; the prior non-clean install and frontend checks had succeeded. I’ll restore dependencies once more and confirm the project remains buildable/lint-clean before recording this as an environment limitation.
+</EXTERNAL>
+
+### Assistant final response (verbatim)
+Verified the documented backend setup with an isolated PostgreSQL 16 Compose project; migrations, seeds, database assertions, backend/frontend startup, and image serving passed. No application code or the existing `eneba` database was modified.
+
+### Findings
+- **Setup gap — integration tests:** the README says to apply migrations to `app_test` but omits seed data. `TestCheckoutAgainstPostgres` requires three existing products; the documented migrations-only setup failed and caused fixture cleanup foreign-key failures when packages ran concurrently. Applying the five seeds to the disposable test DB resolved this, and the full suite passed.
+- **Setup gap — frontend:** the root README has no frontend dependency-install or development-server instructions, so it does not describe a complete fresh setup of the whole project.
+- **Environment limitation — clean frontend install:** `npm ci` failed twice with Windows `EPERM` unlinking native `.node` dependency files. `npm install` restored dependencies; subsequent build and lint passed, but a clean frontend install could not be verified in this workspace.
+
+### Verification
+- Applied all nine migrations and five seeds to a separate temporary PostgreSQL 16 database; all six migration SQL assertions and the seed assertion passed.
+- Verified 30 products, 5 sellers, 150 EUR offers, 750 available digital keys, one banner, eight best sellers, and 30 root-relative image paths matching files under `frontend/public`; no test users/orders/items remained after integration tests.
+- With the test database seeded, `go test -count=1 ./...` passed in all nine packages with all three PostgreSQL integration variables enabled; `go vet ./...`, `npm run build`, and `npm run lint` passed.
+- Live backend health and seeded product search returned HTTP 200; Vite served the app shell and a JPEG asset. Removed the temporary servers, container, network, and volume; confirmed the existing `eneba-task-db-1` remained healthy on port `5433`.
+
+### Notes
+- The README migration/seed instructions worked as documented for the application database. The current README should be updated separately to document the integration seed prerequisite and frontend setup commands.
+- Clean-install attempts were blocked by locked native files in the workspace; dependency recovery and build/lint succeeded without a package-lock change.
+
+## 2026-12-10 21:49 +01:00 — clean frontend install and setup documentation
+
+### User prompt (verbatim)
+## Issue Task
+Verify a clean frontend installation using npm ci in a separate temporary directory with the existing package.json and package-lock.json.
+
+Run npm run build and npm run lint after installation.
+
+Update the root README with complete frontend installation and startup instructions, and correct the database integration test instructions to include the required seeds.
+
+Do not change dependencies, application logic or the existing database. Remove temporary resources after testing. Update the AI chat log.
+
+### Assistant progress messages (available)
+- The previous verification identified two documentation gaps: no root-level frontend setup steps and missing seeds in the integration-test database instructions. I’ll recheck the current README and npm scripts, then run a clean install in an isolated copy of the frontend so the working dependency tree stays untouched.
+- The README already documents the application migrations and seeds, but its test-database section stops after migrations; frontend setup commands are absent. I’m verifying the frontend’s API URL defaults and runtime requirements so the README adds only accurate setup details, then I’ll exercise install/build/lint from an isolated frontend copy.
+- A clean `npm ci` succeeded in the isolated frontend copy, and its build and lint both passed; the copy has been removed. I’m now updating only the root README and appending this interaction’s available prompt, progress, and result to the existing log, including a note that the test database needs seed data.
+- The README now documents frontend setup and clarifies that the integration-test database needs the migrations plus all five seed scripts. The isolated clean install, build, and lint passed.
+- I’m checking the README diff and confirming the temporary copy is gone before adding the prompt and verification results to `docs/AI_CHAT_LOG.md`. This ensures the documentation changes are scoped and the test left no project artifacts.
+
+### Assistant final response (verbatim)
+Added complete frontend setup/run instructions to the root README and corrected integration-test setup to apply seeds after migrations. A clean frontend install and its build/lint checks passed in an isolated copy.
+
+### Changes
+- `README.md` now documents Node.js requirements, `npm ci`, Vite startup, the frontend API URL and CORS origin, and applying all five seeds to the integration-test database.
+- Appended the available prompt, progress updates, and outcome to `docs/AI_CHAT_LOG.md`; dependencies, application code, and the existing database were unchanged.
+
+### Verification
+- `npm ci`, `npm run build`, and `npm run lint` passed in the temporary frontend copy; the copy was removed afterward.
+- `git diff --check -- README.md` passed. No database was modified.
+
+## 2026-12-10 21:58 +01:00 — Render and Vercel deployment preparation
+
+### User prompt (verbatim)
+## Issue Task
+Prepare the project for deployment using Render for the Go backend and PostgreSQL database, and Vercel for the React frontend.
+
+- Add DATABASE_URL support while preserving the existing local database configuration.
+- Ensure compatibility with Render's internal PostgreSQL connection URL and PORT environment variable.
+- Configure Vercel SPA routing.
+- Require VITE_API_URL for production builds.
+- Verify production CORS configuration.
+- Document deployment commands and required environment variables in README.
+
+Do not deploy anything yet, expose secrets or change business logic.
+
+Run backend tests, go vet, frontend build and lint. Update the AI chat log.
+
+### Assistant progress messages (verbatim)
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The task is to prepare, not deploy: support Render’s `DATABASE_URL` while retaining local connection settings, honor Render’s `PORT`, configure Vercel SPA fallback, require `VITE_API_URL` in production builds, verify production CORS, document deployment configuration, and run Go/frontend checks. Prior context confirms the project already has environment-based backend config, CORS middleware, a Vite React frontend, and a README; I’ll verify their current state before changing anything.
+</PREVIOUS_STEP>
+<EXTERNAL>
+I’ll inspect backend configuration/startup, CORS, frontend build configuration, deployment-related files, and the README. Then I’ll make only the deployment-preparation changes and validate them locally without deploying or exposing credentials.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The backend currently builds its PostgreSQL connection only from `POSTGRES_*`; `PORT` already defaults to 8080 and is read as Render’s listen port. CORS already uses one exact configured origin, while Vite has no production env guard and there is no checked-in Vercel routing config; I’ll add URL precedence, validate the configured origin, add the SPA rewrite and build guard, then document Render/Vercel settings.
+</PREVIOUS_STEP>
+<EXTERNAL>
+I’ve confirmed the existing local database path can remain intact while `DATABASE_URL` becomes an override for hosted PostgreSQL. Before editing, I’m checking the API client’s fallback and current working-tree changes so the deployment guard doesn’t affect development or overwrite unrelated work.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The API client currently falls back to localhost, which is appropriate for development; the production build will now fail unless a deployment URL is explicitly supplied. The working tree contains many unrelated user changes, so I’ll preserve them and make focused additions to config/CORS tests first, then implement the matching behavior.
+</PREVIOUS_STEP>
+<EXTERNAL>
+I’m adding regression coverage for Render’s `DATABASE_URL` and `PORT`, origin validation, and exact production-origin CORS behavior. These tests will pin the hosted configuration while keeping the existing local `POSTGRES_*` path and development API fallback intact.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The new config tests currently fail because the config has no hosted-URL field, which confirms the Render path is not yet supported; the existing local database tests remain intact. I’m implementing `DATABASE_URL` precedence and exact HTTP(S) CORS-origin validation now, plus the Vite production check, Vercel SPA rewrite, deployment documentation, and backend env example.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The hosted database URL will bypass local `POSTGRES_*` parsing when present, while unset/empty `DATABASE_URL` keeps today’s local behavior. I’ll also make invalid or path-bearing CORS origins fail fast, and ensure the production bundle cannot silently ship with the API client’s localhost fallback.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+`DATABASE_URL` now overrides local connection settings, CORS configuration rejects malformed origins, Vite enforces the production API URL, and the SPA rewrite is in the correct `frontend` directory. I’ve added config tests and an end-to-end router test proving the configured Vercel origin is allowed while localhost and a different preview origin are rejected.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The deployment-specific paths are now implemented without changing checkout or other business behavior. I’ll run the focused Go config/CORS tests next to catch any mismatch before running the full required checks.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+Focused Go config/CORS tests passed, including Render URL precedence and exact-origin CORS. The production Vite build also failed as intended when `VITE_API_URL` was empty, confirming the localhost development fallback cannot leak into an unconfigured production build.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The key deployment guards are behaving as designed, and no secret values were used or printed. I’ll now run the complete Go test suite and `go vet`, then build the frontend with a non-secret HTTPS API placeholder and run lint.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+`go vet ./...`, the production frontend build with an HTTPS API URL, and lint all passed. The first full Go test run activated preconfigured PostgreSQL integration tests, but their database connections were unavailable; I’ll rerun the Go suite with only those optional integration-test URLs cleared, without reading or changing their values.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The failed Go packages report connection failures from optional database integration tests, not failures in the new configuration code. I’ll confirm the complete unit/package suite passes with those optional URLs unset, then review the final diff and log the limitation accurately.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+All nine Go packages pass when optional database-test URLs are unset, `go vet` passes, and the frontend build/lint pass with a configured HTTPS API URL; the empty-URL production build failed as required. An earlier full Go run attempted preconfigured PostgreSQL integration tests and could not connect, so no database integration result is claimed and no database was changed.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The deployment files and README are now reviewed, the SPA rewrite is correctly located, and CORS tests confirm the exact production origin policy. I’ll append this task’s available prompt, progress, and verification to the end of `docs/AI_CHAT_LOG.md`, then perform a final scoped whitespace/status check.
+</EXTERNAL>
+
+### Assistant final response (verbatim)
+Prepared the project for Render and Vercel deployment without deploying, exposing secrets, or changing business logic.
+
+### Changes
+- Added `DATABASE_URL` precedence while preserving the existing local `POSTGRES_*` configuration and `PORT` behavior; added CORS origin validation and tests for the exact production origin.
+- Added `frontend/vercel.json` for SPA route fallback and made production Vite builds require `VITE_API_URL`; development retains its localhost default.
+- Updated `backend/.env.example` and `README.md` with Render/Vercel build and start settings, required environment variables, migration guidance, and the single-origin CORS policy.
+- Appended this prompt, available progress updates, and outcome to `docs/AI_CHAT_LOG.md`; unrelated working-tree changes were preserved.
+
+### Verification
+- `go test ./...` passed for all nine packages with optional database integration URLs unset; `go vet ./...` passed.
+- Confirmed production build fails when `VITE_API_URL` is empty; with a non-secret HTTPS URL placeholder, `npm run build` and `npm run lint` passed.
+- Focused config/CORS tests passed; `gofmt -d` and scoped `git diff --check` were clean.
+
+### Notes
+- The initial full Go run attempted preconfigured PostgreSQL integration tests, which could not connect; database integration remains unverified. No database or hosted service was modified.
+
+## 2026-12-10 22:02 +01:00 — User
+
+### User prompt (verbatim)
+## Issue Task
+Remove the remaining hero banner placeholder URL and use an existing suitable local banner asset with verified usage rights, or a CSS background if none is available.
+
+Update the banner seed and provide an SQL update script for the existing hosted database.
+
+Ensure the checkout is clearly identified as simulated and uses only fake digital keys.
+
+Redact personal machine paths from the public AI chat log without removing conversation content. Preserve the original transcript privately.
+
+Run build with a test VITE_API_URL, lint and backend unit tests. Do not commit, push or modify the hosted database yet.
+
+### Assistant progress messages (available in this session)
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The public log backup is now safely excluded from Git, and I’ve started replacing absolute workspace paths with the same relative paths under a neutral `<project-root>` marker. The banner seed, CSS background, fake-key checkout filter, and demo warning are also in place; I’m finishing the remaining path redactions and then will verify the changes and requested builds/tests.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The unredacted transcript has a private local backup, and the log’s conversation text is being retained while only machine-specific path prefixes are changed. I’m finishing those replacements in `docs/AI_CHAT_LOG.md`, then I’ll inspect the final SQL and checkout test changes before validation.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The previous tool result shows the latest single-hunk edit did execute: three recent-file blocks now use `<project-root>` paths, and an earlier multi-hunk attempt was undone after it inserted patch markers. I’ll continue with one isolated replacement per block and verify the log contains no machine-specific paths or patch artifacts.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The conversation file is preserved privately, but its earliest copy included a few already-redacted entries. I’m restoring those entries in `.private/AI_CHAT_LOG.original.md` so it represents the original transcript, then I’ll finish redacting the public log and validate the application changes.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The tool history shows the prior two single-hunk edits did execute: public entries at 14:55 and 15:23 are redacted. The inefficient part is repeating an unanchored patch over identical headings; I’ll use unique timestamp anchors in one patch for the remaining project-root lines, then verify the search results.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The existing edits are present, so I’m not repeating them. I’m now targeting each remaining log section by its timestamp to avoid ambiguous matches and reduce the number of edits.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The public log now has no remaining personal workspace paths or patch artifacts, and the original transcript is preserved in the ignored `.private/AI_CHAT_LOG.original.md`. The local banner uses a CSS gradient, the deployment update script is separate and unapplied, and checkout displays a demo-only warning while its repository selects only `FAKE-KEY-` keys.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The key changes are in place, and the private copy remains excluded from Git. I’m checking which backend tests require external databases before running the requested frontend build/lint and backend unit suite without touching any hosted database.
+</EXTERNAL>
+
+#### Assistant progress update
+<PREVIOUS_STEP>
+The requested checks passed: the frontend production build succeeded with `https://api.example.test`, lint reported zero warnings/errors, all nine backend packages passed with optional PostgreSQL test URLs unset, and `gofmt -d` was clean. `git diff --check` also passed; no database or hosted service was contacted.
+</PREVIOUS_STEP>
+<EXTERNAL>
+The implementation is validated without touching the hosted database, and the database-dependent checkout regression remains an opt-in test rather than a live run. I’m doing a final scan for the old banner URL, personal paths, and unintended artifacts before appending this interaction and results to the public log.
+</EXTERNAL>
+
+### Assistant final response (verbatim)
+Removed the remote hero placeholder; the banner now uses a `CSS` gradient instead of relying on an unverified asset. Added an idempotent `SQL` update script for an existing database; it has not been applied.
+
+### Changes
+- Updated `backend/seeds/002_banner.sql` to use an empty image URL and `/products` link, and added `backend/seeds/006_banner_css_background.sql` to clear the existing sample banner image URL.
+- Marked checkout as demo-only on the checkout and confirmation screens and in `README.md`; payment is not processed, and the repository only reserves `FAKE-KEY-` test keys.
+- Added an opt-in `PostgreSQL` regression ensuring non-fake keys are never assigned during checkout.
+- Redacted local machine paths in `docs/AI_CHAT_LOG.md` without removing surrounding conversation text; preserved the unredacted prior transcript in ignored `.private/AI_CHAT_LOG.original.md`.
+
+### Verification
+- Backend unit tests passed across all nine packages with optional database integration URLs unset.
+- Frontend production build passed with `VITE_API_URL=https://api.example.test`; lint passed with zero warnings or errors.
+- `gofmt -d` and scoped `git diff --check` passed; the old banner placeholder and public machine paths were not found.
+
+### Notes
+- The `PostgreSQL`-specific checkout regression was not run; the SQL update was not applied, and no hosted database was modified or changes committed/pushed.

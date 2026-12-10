@@ -1,0 +1,139 @@
+.homepage {
+    display: grid;
+    gap: clamp(32px, 5vw, 56px);
+}
+
+.homepage-hero {
+    position: relative;
+    display: flex;
+    min-height: clamp(280px, 38vw, 440px);
+    align-items: flex-end;
+    overflow: hidden;
+    isolation: isolate;
+    border: 1px solid var(--color-border);
+    border-radius: 24px;
+    background:
+        radial-gradient(ellipse at 82% 18%, rgba(116, 72, 255, 0.55), transparent 44%),
+        radial-gradient(ellipse at 70% 105%, rgba(38, 171, 170, 0.28), transparent 48%),
+        linear-gradient(135deg, var(--color-primary-dark), var(--color-surface));
+}
+
+.homepage-hero::before {
+    position: absolute;
+    z-index: -1;
+    background: linear-gradient(90deg, rgba(20, 8, 48, 0.42), rgba(20, 8, 48, 0.16) 65%, rgba(20, 8, 48, 0.08));
+    content: "";
+    inset: 0;
+}
+
+.homepage-hero__image {
+    position: absolute;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    inset: 0;
+}
+
+.homepage-hero__content {
+    width: min(100%, 720px);
+    padding: clamp(24px, 6vw, 64px);
+}
+
+.homepage-hero__content h1 {
+    max-width: 16ch;
+    margin: 0;
+    font-size: clamp(2rem, 5vw, 3.8rem);
+    line-height: 1.05;
+}
+
+.homepage-hero__content p {
+    max-width: 56ch;
+    margin: 18px 0 0;
+    color: var(--color-muted);
+    font-size: clamp(1rem, 1.6vw, 1.2rem);
+    line-height: 1.6;
+}
+
+.homepage-hero__link {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    gap: 8px;
+    margin-top: 24px;
+    padding: 0 16px;
+    border-radius: 10px;
+    background: var(--color-accent);
+    color: var(--color-primary-dark);
+    font-weight: 800;
+}
+
+.homepage-hero__link:hover {
+    background: var(--color-text);
+}
+
+.homepage-hero--status {
+    min-height: 220px;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.homepage-section {
+    display: grid;
+    gap: 18px;
+}
+
+.homepage-section__header h2 {
+    margin: 0;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.homepage-status {
+    margin: 0;
+    padding: 22px;
+    border: 1px solid var(--color-border);
+    border-radius: 14px;
+    background: var(--color-surface);
+    color: var(--color-muted);
+    line-height: 1.5;
+    text-align: center;
+}
+
+.homepage-hero--status .homepage-status {
+    width: min(100%, 520px);
+}
+
+@media (max-width: 1000px) {
+    .product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .homepage-hero {
+        min-height: 300px;
+        border-radius: 18px;
+    }
+
+    .product-card__content {
+        padding: 12px;
+    }
+}
+
+@media (max-width: 400px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}

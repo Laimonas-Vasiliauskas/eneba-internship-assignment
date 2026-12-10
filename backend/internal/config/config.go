@@ -17,21 +17,46 @@ const (
 )
 
 type Config struct {
-	Port              int
-	DatabaseHost      string
-	DatabasePort      int
-	DatabaseSSLMode   string
-	DatabaseName      string
-	DatabaseUser      string
-	DatabasePassword  string
-	JWTSecret         string
-	CORSAllowedOrigin string
+	Port                     int
+	DatabaseConnectionString string
+	DatabaseHost             string
+	DatabasePort             int
+	DatabaseSSLMode          string
+	DatabaseName             string
+	DatabaseUser             string
+	DatabasePassword         string
+	JWTSecret                string
+	CORSAllowedOrigin        string
 }
 
 func Load() (Config, error) {
 	port, err := loadPort("PORT", defaultPort)
 	if err != nil {
 		return Config{}, err
+	}
+
+	jwtSecret, err := requiredEnv("JWT_SECRET")
+	if err != nil {
+		return Config{}, err
+	}
+	if len([]byte(jwtSecret)) < 32 {
+		return Config{}, fmt.Errorf("JWT_SECRET must be at least 32 bytes")
+	}
+	corsAllowedOrigin := os.Getenv("CORS_ALLOWED_ORIGIN")
+	if corsAllowedOrigin == "" {
+		corsAllowedOrigin = defaultCORSOrigin
+	}
+	if err := validateCORSOrigin(corsAllowedOrigin); err != nil {
+		return Config{}, err
+	}
+
+	if databaseConnectionString := os.Getenv("DATABASE_URL"); databaseConnectionString != "" {
+		return Config{
+			Port:                     port,
+			DatabaseConnectionString: databaseConnectionString,
+			JWTSecret:                jwtSecret,
+			CORSAllowedOrigin:        corsAllowedOrigin,
+		}, nil
 	}
 
 	databasePort, err := loadPort("POSTGRES_PORT", defaultDatabasePort)
@@ -64,18 +89,6 @@ func Load() (Config, error) {
 	if databaseHost == "" {
 		databaseHost = defaultDatabaseHost
 	}
-	jwtSecret, err := requiredEnv("JWT_SECRET")
-	if err != nil {
-		return Config{}, err
-	}
-	if len([]byte(jwtSecret)) < 32 {
-		return Config{}, fmt.Errorf("JWT_SECRET must be at least 32 bytes")
-	}
-	corsAllowedOrigin := os.Getenv("CORS_ALLOWED_ORIGIN")
-	if corsAllowedOrigin == "" {
-		corsAllowedOrigin = defaultCORSOrigin
-	}
-
 	return Config{
 		Port:              port,
 		DatabaseHost:      databaseHost,
@@ -117,7 +130,19 @@ func requiredEnv(name string) (string, error) {
 	return value, nil
 }
 
+func validateCORSOrigin(origin string) error {
+	parsed, err := url.Parse(origin)
+	if err != nil || (parsed.Scheme != "http" && parsed.Scheme != "https") || parsed.Host == "" || parsed.User != nil || parsed.Path != "" || parsed.RawQuery != "" || parsed.Fragment != "" {
+		return fmt.Errorf("invalid CORS_ALLOWED_ORIGIN: must be an http or https origin without a path")
+	}
+	return nil
+}
+
 func (c Config) DatabaseURL() string {
+	if c.DatabaseConnectionString != "" {
+		return c.DatabaseConnectionString
+	}
+
 	connectionURL := url.URL{
 		Scheme: "postgres",
 		User:   url.UserPassword(c.DatabaseUser, c.DatabasePassword),

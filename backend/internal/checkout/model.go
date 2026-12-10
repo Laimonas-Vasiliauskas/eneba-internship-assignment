@@ -1,10 +1,23 @@
 package checkout
 
+import (
+	"encoding/hex"
+	"strings"
+)
+
 const (
 	maxCheckoutRequestBodyBytes  = 16 << 10
 	maxDistinctOffersPerCheckout = 20
 	maxQuantityPerOffer          = 10
 )
+
+func validIdempotencyKey(key string) bool {
+	if len(key) != 36 || key[8] != '-' || key[13] != '-' || key[18] != '-' || key[23] != '-' {
+		return false
+	}
+	_, err := hex.DecodeString(strings.ReplaceAll(key, "-", ""))
+	return err == nil
+}
 
 type ItemRequest struct {
 	OfferID  int64 `json:"offer_id"`

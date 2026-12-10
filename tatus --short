@@ -1,0 +1,69 @@
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'backend/.env.example', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'backend/internal/checkout/handler.go', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'backend/internal/checkout/handler_test.go', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'backend/internal/checkout/model.go', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'backend/internal/checkout/repository.go', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'backend/internal/checkout/repository_integration_test.go', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'backend/internal/config/config.go', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'backend/internal/config/config_test.go', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'backend/internal/server/cors.go', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'backend/internal/server/cors_test.go', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'backend/seeds/001_marketplace.sql', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'backend/seeds/001_marketplace_test.sql', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'backend/seeds/002_banner.sql', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/AI_CHAT_LOG.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'frontend/index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'frontend/src/components/layout/Footer.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'frontend/src/components/layout/Header.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'frontend/src/components/layout/MainLayout.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'frontend/src/components/ui/ProductCard.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'frontend/src/features/auth/LoginPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'frontend/src/features/auth/RegisterPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'frontend/src/features/cart/CartPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'frontend/src/features/checkout/CheckoutPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'frontend/src/features/orders/OrdersPage.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'frontend/src/services/api.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'frontend/vite.config.ts', LF will be replaced by CRLF the next time Git touches it
+ .gitignore                                         |    3 [32m+[m
+ README.md                                          |   80 [32m+[m[31m-[m
+ backend/.env.example                               |    2 [32m+[m
+ backend/internal/checkout/handler.go               |   22 [32m+[m[31m-[m
+ backend/internal/checkout/handler_test.go          |   91 [32m+[m[31m-[m
+ backend/internal/checkout/model.go                 |   13 [32m+[m
+ backend/internal/checkout/repository.go            |  154 [32m+[m[31m-[m
+ .../checkout/repository_integration_test.go        |  171 [32m+[m[31m-[m
+ backend/internal/config/config.go                  |   67 [32m+[m[31m-[m
+ backend/internal/config/config_test.go             |   26 [32m+[m
+ backend/internal/server/cors.go                    |    4 [32m+[m[31m-[m
+ backend/internal/server/cors_test.go               |   30 [32m+[m[31m-[m
+ backend/seeds/001_marketplace.sql                  |    5 [32m+[m[31m-[m
+ backend/seeds/001_marketplace_test.sql             |    9 [32m+[m
+ backend/seeds/002_banner.sql                       |   14 [32m+[m[31m-[m
+ docs/AI_CHAT_LOG.md                                | 2161 [32m+++++++++++++++++++[m[31m-[m
+ frontend/README.md                                 |   32 [31m-[m
+ frontend/index.html                                |    2 [32m+[m[31m-[m
+ frontend/src/app/providers.tsx                     |    3 [32m+[m[31m-[m
+ frontend/src/app/router.tsx                        |   51 [32m+[m[31m-[m
+ frontend/src/components/layout/Footer.tsx          |   23 [32m+[m
+ frontend/src/components/layout/Header.tsx          |  163 [32m++[m
+ frontend/src/components/layout/MainLayout.tsx      |   15 [32m+[m
+ frontend/src/components/ui/Button.tsx              |    0
+ frontend/src/components/ui/Loading.tsx             |    0
+ frontend/src/components/ui/ProductCard.tsx         |   66 [32m+[m
+ frontend/src/features/auth/LoginPage.tsx           |  102 [32m+[m
+ frontend/src/features/auth/RegisterPage.tsx        |  133 [32m++[m
+ frontend/src/features/cart/CartPage.tsx            |  158 [32m++[m
+ frontend/src/features/catalog/CatalogPage.tsx      |    0
+ frontend/src/features/checkout/CheckoutPage.tsx    |  415 [32m++++[m
+ frontend/src/features/home/HomePage.tsx            |  123 [32m+[m[31m-[m
+ frontend/src/features/orders/OrdersPage.tsx        |  159 [32m++[m
+ frontend/src/features/product/ProductPage.tsx      |    0
+ frontend/src/services/api.ts                       |  192 [32m++[m
+ frontend/src/styles/global.css                     |  337 [32m+++[m
+ frontend/src/types/offer.ts                        |    0
+ frontend/src/types/product.ts                      |    0
+ frontend/src/types/user.ts                         |    0
+ frontend/vite.config.ts                            |   13 [32m+[m[31m-[m
+ 40 files changed, 4662 insertions(+), 177 deletions(-)

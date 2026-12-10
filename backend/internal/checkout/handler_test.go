@@ -16,20 +16,24 @@ import (
 )
 
 const checkoutTestSecret = "checkout-handler-test-secret-32-bytes"
+const checkoutTestIdempotencyKey = "2cb1dbb2-0fc7-4e31-bb3d-000000000001"
 
 type fakeCheckoutRepository struct {
-	userID int64
-	items  []ItemRequest
-	order  Order
-	err    error
-	calls  int
+	userID         int64
+	idempotencyKey string
+	items          []ItemRequest
+	order          Order
+	replayed       bool
+	err            error
+	calls          int
 }
 
-func (r *fakeCheckoutRepository) Checkout(_ context.Context, userID int64, items []ItemRequest) (Order, error) {
+func (r *fakeCheckoutRepository) Checkout(_ context.Context, userID int64, idempotencyKey string, items []ItemRequest) (Order, bool, error) {
 	r.calls++
 	r.userID = userID
+	r.idempotencyKey = idempotencyKey
 	r.items = items
-	return r.order, r.err
+	return r.order, r.replayed, r.err
 }
 
 func TestCreateRequiresAuthentication(t *testing.T) {
@@ -73,6 +77,7 @@ func TestCreateValidatesRequestBeforeCheckout(t *testing.T) {
 			handler := authenticatedCheckoutHandler(t, 42, NewHandler(repository).Create)
 			recorder := httptest.NewRecorder()
 			request := httptest.NewRequest(http.MethodPost, "/api/checkout", strings.NewReader(test.body))
+			request.Header.Set("Idempotency-Key", checkoutTestIdempotencyKey)
 
 			handler.ServeHTTP(recorder, request)
 
@@ -103,6 +108,7 @@ func TestCreateAcceptsCheckoutLimits(t *testing.T) {
 	handler := authenticatedCheckoutHandler(t, 42, NewHandler(repository).Create)
 	recorder := httptest.NewRecorder()
 	request := httptest.NewRequest(http.MethodPost, "/api/checkout", strings.NewReader(string(body)))
+	request.Header.Set("Idempotency-Key", checkoutTestIdempotencyKey)
 
 	handler.ServeHTTP(recorder, request)
 
@@ -144,7 +150,7 @@ func TestRepositoryRejectsCheckoutLimitsBeforeDatabaseAccess(t *testing.T) {
 
 	for _, test := range tests {
 		t.Run(test.name, func(t *testing.T) {
-			_, err := NewRepository(nil).Checkout(context.Background(), 42, test.items)
+			_, _, err := NewRepository(nil).Checkout(context.Background(), 42, checkoutTestIdempotencyKey, test.items)
 			if !errors.Is(err, ErrInvalidItems) {
 				t.Fatalf("expected %v, got %v", ErrInvalidItems, err)
 			}
@@ -167,6 +173,7 @@ func TestCreateReturnsOrderAndUsesAuthenticatedUser(t *testing.T) {
 	handler := authenticatedCheckoutHandler(t, 42, NewHandler(repository).Create)
 	recorder := httptest.NewRecorder()
 	request := httptest.NewRequest(http.MethodPost, "/api/checkout", strings.NewReader(`{"items":[{"offer_id":9,"quantity":2}]}`))
+	request.Header.Set("Idempotency-Key", checkoutTestIdempotencyKey)
 
 	handler.ServeHTTP(recorder, request)
 
@@ -176,8 +183,8 @@ func TestCreateReturnsOrderAndUsesAuthenticatedUser(t *testing.T) {
 	if recorder.Header().Get("Content-Type") != "application/json" {
 		t.Fatalf("expected application/json, got %q", recorder.Header().Get("Content-Type"))
 	}
-	if repository.calls != 1 || repository.userID != 42 || len(repository.items) != 1 {
-		t.Fatalf("unexpected repository call: calls=%d user=%d items=%v", repository.calls, repository.userID, repository.items)
+	if repository.calls != 1 || repository.userID != 42 || repository.idempotencyKey != checkoutTestIdempotencyKey || len(repository.items) != 1 {
+		t.Fatalf("unexpected repository call: calls=%d user=%d key=%q items=%v", repository.calls, repository.userID, repository.idempotencyKey, repository.items)
 	}
 	var response Order
 	if err := json.Unmarshal(recorder.Body.Bytes(), &response); err != nil {
@@ -198,6 +205,7 @@ func TestCreateMapsCheckoutErrorsWithoutExposingDetails(t *testing.T) {
 		{name: "missing offer", err: ErrOfferNotFound, wantStatus: http.StatusBadRequest, wantError: "Offer not found"},
 		{name: "non EUR offer", err: ErrOfferNotEUR, wantStatus: http.StatusConflict, wantError: "Offer is unavailable"},
 		{name: "insufficient stock", err: ErrInsufficientStock, wantStatus: http.StatusConflict, wantError: "Offer is unavailable"},
+		{name: "idempotency key reused", err: ErrIdempotencyKeyReuse, wantStatus: http.StatusConflict, wantError: "Idempotency key was already used with different checkout contents"},
 		{name: "database failure", err: errors.New("private database details"), wantStatus: http.StatusInternalServerError, wantError: "Checkout failed"},
 	}
 
@@ -206,6 +214,7 @@ func TestCreateMapsCheckoutErrorsWithoutExposingDetails(t *testing.T) {
 			handler := authenticatedCheckoutHandler(t, 42, NewHandler(&fakeCheckoutRepository{err: test.err}).Create)
 			recorder := httptest.NewRecorder()
 			request := httptest.NewRequest(http.MethodPost, "/api/checkout", strings.NewReader(`{"items":[{"offer_id":1,"quantity":1}]}`))
+			request.Header.Set("Idempotency-Key", checkoutTestIdempotencyKey)
 
 			handler.ServeHTTP(recorder, request)
 
@@ -217,6 +226,68 @@ func TestCreateMapsCheckoutErrorsWithoutExposingDetails(t *testing.T) {
 				t.Fatal("response exposed an internal error")
 			}
 		})
+	}
+}
+
+func TestCreateRequiresValidIdempotencyKey(t *testing.T) {
+	tests := []struct {
+		name string
+		key  string
+	}{
+		{name: "missing"},
+		{name: "malformed", key: "not-a-uuid"},
+	}
+	for _, test := range tests {
+		t.Run(test.name, func(t *testing.T) {
+			repository := &fakeCheckoutRepository{}
+			handler := authenticatedCheckoutHandler(t, 42, NewHandler(repository).Create)
+			recorder := httptest.NewRecorder()
+			request := httptest.NewRequest(http.MethodPost, "/api/checkout", strings.NewReader(`{"items":[{"offer_id":1,"quantity":1}]}`))
+			if test.key != "" {
+				request.Header.Set("Idempotency-Key", test.key)
+			}
+
+			handler.ServeHTTP(recorder, request)
+
+			if recorder.Code != http.StatusBadRequest {
+				t.Fatalf("expected status %d, got %d", http.StatusBadRequest, recorder.Code)
+			}
+			assertCheckoutJSONError(t, recorder, "A valid Idempotency-Key UUID is required")
+			if repository.calls != 0 {
+				t.Fatal("repository was called with an invalid idempotency key")
+			}
+		})
+	}
+}
+
+func TestCreateNormalizesIdempotencyKey(t *testing.T) {
+	repository := &fakeCheckoutRepository{}
+	handler := authenticatedCheckoutHandler(t, 42, NewHandler(repository).Create)
+	recorder := httptest.NewRecorder()
+	request := httptest.NewRequest(http.MethodPost, "/api/checkout", strings.NewReader(`{"items":[{"offer_id":9,"quantity":1}]}`))
+	request.Header.Set("Idempotency-Key", strings.ToUpper(checkoutTestIdempotencyKey))
+
+	handler.ServeHTTP(recorder, request)
+
+	if recorder.Code != http.StatusCreated {
+		t.Fatalf("expected status %d, got %d", http.StatusCreated, recorder.Code)
+	}
+	if repository.idempotencyKey != checkoutTestIdempotencyKey {
+		t.Fatalf("expected normalized key %q, got %q", checkoutTestIdempotencyKey, repository.idempotencyKey)
+	}
+}
+
+func TestCreateReturnsOKForIdempotentReplay(t *testing.T) {
+	repository := &fakeCheckoutRepository{replayed: true, order: Order{ID: 17, Currency: "EUR"}}
+	handler := authenticatedCheckoutHandler(t, 42, NewHandler(repository).Create)
+	recorder := httptest.NewRecorder()
+	request := httptest.NewRequest(http.MethodPost, "/api/checkout", strings.NewReader(`{"items":[{"offer_id":9,"quantity":1}]}`))
+	request.Header.Set("Idempotency-Key", checkoutTestIdempotencyKey)
+
+	handler.ServeHTTP(recorder, request)
+
+	if recorder.Code != http.StatusOK {
+		t.Fatalf("expected replay status %d, got %d", http.StatusOK, recorder.Code)
 	}
 }
 

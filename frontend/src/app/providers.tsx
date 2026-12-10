@@ -3,6 +3,7 @@ import {
     QueryClient,
     QueryClientProvider,
 } from "@tanstack/react-query";
+import AuthSessionProvider from "../features/auth/AuthSessionProvider";
 
 const queryClient = new QueryClient({
     defaultOptions: {
@@ -20,7 +21,7 @@ interface ProvidersProps {
 export function Providers({ children }: ProvidersProps) {
     return (
         <QueryClientProvider client={queryClient}>
-            {children}
+            <AuthSessionProvider>{children}</AuthSessionProvider>
         </QueryClientProvider>
     );
 }

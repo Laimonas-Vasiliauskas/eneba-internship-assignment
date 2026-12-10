@@ -68,7 +68,7 @@ func TestCORSHandlesPreflight(t *testing.T) {
 	request := httptest.NewRequest(http.MethodOptions, "/api/auth/login", nil)
 	request.Header.Set("Origin", testCORSOrigin)
 	request.Header.Set("Access-Control-Request-Method", http.MethodPost)
-	request.Header.Set("Access-Control-Request-Headers", "content-type, authorization")
+	request.Header.Set("Access-Control-Request-Headers", "content-type, authorization, idempotency-key")
 	recorder := httptest.NewRecorder()
 
 	handler.ServeHTTP(recorder, request)
@@ -85,7 +85,7 @@ func TestCORSHandlesPreflight(t *testing.T) {
 	if got := recorder.Header().Get("Access-Control-Allow-Methods"); got != "GET, POST, OPTIONS" {
 		t.Errorf("unexpected allowed methods %q", got)
 	}
-	if got := recorder.Header().Get("Access-Control-Allow-Headers"); got != "Content-Type, Authorization" {
+	if got := recorder.Header().Get("Access-Control-Allow-Headers"); got != "Content-Type, Authorization, Idempotency-Key" {
 		t.Errorf("unexpected allowed headers %q", got)
 	}
 }
@@ -147,5 +147,31 @@ func TestRouterAppliesCORSToRoutes(t *testing.T) {
 	}
 	if got := recorder.Header().Get("Access-Control-Allow-Origin"); got != testCORSOrigin {
 		t.Fatalf("expected router CORS origin %q, got %q", testCORSOrigin, got)
+	}
+}
+
+func TestCORSUsesExactConfiguredProductionOrigin(t *testing.T) {
+	productionOrigin := "https://marketplace.example.vercel.app"
+	handler := NewRouter(nil, strings.Repeat("x", 32), productionOrigin)
+
+	allowedRequest := httptest.NewRequest(http.MethodGet, "/api/health", nil)
+	allowedRequest.Header.Set("Origin", productionOrigin)
+	allowedRecorder := httptest.NewRecorder()
+	handler.ServeHTTP(allowedRecorder, allowedRequest)
+	if allowedRecorder.Code != http.StatusOK {
+		t.Fatalf("expected production origin status %d, got %d", http.StatusOK, allowedRecorder.Code)
+	}
+	if got := allowedRecorder.Header().Get("Access-Control-Allow-Origin"); got != productionOrigin {
+		t.Fatalf("expected production origin %q, got %q", productionOrigin, got)
+	}
+
+	for _, origin := range []string{"http://localhost:5173", "https://other.example.vercel.app"} {
+		request := httptest.NewRequest(http.MethodGet, "/api/health", nil)
+		request.Header.Set("Origin", origin)
+		recorder := httptest.NewRecorder()
+		handler.ServeHTTP(recorder, request)
+		if recorder.Code != http.StatusForbidden {
+			t.Errorf("expected origin %q to be rejected with %d, got %d", origin, http.StatusForbidden, recorder.Code)
+		}
 	}
 }

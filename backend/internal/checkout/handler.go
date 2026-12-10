@@ -6,13 +6,14 @@ import (
 	"errors"
 	"io"
 	"net/http"
+	"strings"
 
 	"backend/internal/apiresponse"
 	"backend/internal/auth"
 )
 
 type checkoutRepository interface {
-	Checkout(ctx context.Context, userID int64, items []ItemRequest) (Order, error)
+	Checkout(ctx context.Context, userID int64, idempotencyKey string, items []ItemRequest) (Order, bool, error)
 }
 
 type Handler struct {
@@ -27,6 +28,11 @@ func (h *Handler) Create(w http.ResponseWriter, r *http.Request) {
 	userID, ok := auth.UserIDFromContext(r.Context())
 	if !ok || userID <= 0 {
 		apiresponse.WriteError(w, http.StatusUnauthorized, "Unauthorized")
+		return
+	}
+	idempotencyKey := strings.ToLower(strings.TrimSpace(r.Header.Get("Idempotency-Key")))
+	if !validIdempotencyKey(idempotencyKey) {
+		apiresponse.WriteError(w, http.StatusBadRequest, "A valid Idempotency-Key UUID is required")
 		return
 	}
 
@@ -65,9 +71,13 @@ func (h *Handler) Create(w http.ResponseWriter, r *http.Request) {
 		seenOffers[item.OfferID] = struct{}{}
 	}
 
-	order, err := h.repo.Checkout(r.Context(), userID, request.Items)
-	if errors.Is(err, ErrInvalidItems) || errors.Is(err, ErrPriceOverflow) {
+	order, replayed, err := h.repo.Checkout(r.Context(), userID, idempotencyKey, request.Items)
+	if errors.Is(err, ErrInvalidItems) || errors.Is(err, ErrInvalidIdempotencyKey) || errors.Is(err, ErrPriceOverflow) {
 		apiresponse.WriteError(w, http.StatusBadRequest, "Invalid checkout input")
+		return
+	}
+	if errors.Is(err, ErrIdempotencyKeyReuse) {
+		apiresponse.WriteError(w, http.StatusConflict, "Idempotency key was already used with different checkout contents")
 		return
 	}
 	if errors.Is(err, ErrOfferNotFound) {
@@ -84,6 +94,10 @@ func (h *Handler) Create(w http.ResponseWriter, r *http.Request) {
 	}
 
 	w.Header().Set("Content-Type", "application/json")
-	w.WriteHeader(http.StatusCreated)
+	if replayed {
+		w.WriteHeader(http.StatusOK)
+	} else {
+		w.WriteHeader(http.StatusCreated)
+	}
 	_ = json.NewEncoder(w).Encode(order)
 }
